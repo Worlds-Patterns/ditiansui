@@ -1,0 +1,70 @@
+site_name: 滴天髓研读
+site_description: 《滴天髓》原文、注释与个人研读笔记
+site_author: Worlds Patterns
+site_url: https://sundekun.com/ditiansui/
+repo_url: https://github.com/Worlds-Patterns/ditiansui
+repo_name: Worlds-Patterns/ditiansui
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; Worlds Patterns · 正文 CC BY-NC-SA 4.0
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.footnote.tooltips
+  palette:
+    - scheme: default
+      primary: brown
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: 切换到夜间模式
+    - scheme: slate
+      primary: brown
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: 切换到日间模式
+  font: false
+
+extra_css:
+  - assets/extra.css
+
+plugins:
+  - search:
+      lang: zh
+      separator: '[\s​\-]'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: "¶"
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: index.md
+  - 通神论:
+      - tongshen/index.md
+      - 天道: tongshen/01-tiandao.md
+  - 六亲论:
+      - liuqin/index.md
+  - 写作指南:
+      - guide/index.md
+      - 篇目模板: guide/template.md
+  - 关于: about.md
