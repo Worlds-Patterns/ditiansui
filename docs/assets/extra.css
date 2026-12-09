@@ -1,15 +1,71 @@
-/* 中文排版：衬线正文，原文段落醒目 */
+/* 现代、简洁：无衬线正文，白色顶栏，靛蓝强调色 */
 :root {
-  --md-text-font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+  --md-text-font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Noto Sans SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --md-code-font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --yuanwen-font: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
 }
-.md-typeset { line-height: 1.9; letter-spacing: 0.02em; }
 
-/* 原文 */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #ffffff;
+  --md-primary-fg-color--light: #ffffff;
+  --md-primary-fg-color--dark: #f4f4f5;
+  --md-primary-bg-color: #18181b;
+  --md-primary-bg-color--light: #52525b;
+  --md-accent-fg-color: #4f46e5;
+  --md-accent-fg-color--transparent: rgba(79, 70, 229, 0.08);
+  --md-typeset-a-color: #4f46e5;
+  --md-default-fg-color: #18181b;
+  --md-default-fg-color--light: #52525b;
+  --yuanwen-bg: #f5f5ff;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 240;
+  --md-default-bg-color: #0b0b0f;
+  --md-primary-fg-color: #0b0b0f;
+  --md-primary-fg-color--light: #18181b;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #f4f4f5;
+  --md-primary-bg-color--light: #a1a1aa;
+  --md-accent-fg-color: #818cf8;
+  --md-accent-fg-color--transparent: rgba(129, 140, 248, 0.12);
+  --md-typeset-a-color: #a5b4fc;
+  --md-default-fg-color: #e4e4e7;
+  --md-default-fg-color--light: #a1a1aa;
+  --yuanwen-bg: #16162a;
+}
+
+/* 顶栏与标签栏：白底细边框，不加阴影 */
+.md-header, .md-tabs {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+.md-header { box-shadow: none; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-header--shadow { box-shadow: none; }
+.md-tabs { border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-tabs__link { opacity: .7; font-weight: 500; }
+.md-tabs__link--active, .md-tabs__link:hover { opacity: 1; color: var(--md-accent-fg-color); }
+.md-search__form { background-color: var(--md-default-fg-color--lightest); border-radius: 8px; }
+.md-search__input::placeholder, .md-search__icon { color: var(--md-default-fg-color--light); }
+
+/* 正文 */
+.md-typeset { font-size: .82rem; line-height: 1.85; }
+.md-typeset h1 { font-weight: 700; color: var(--md-default-fg-color); letter-spacing: -.01em; }
+.md-typeset h2 { font-weight: 650; }
+.md-typeset table:not([class]) { border-radius: 8px; font-size: .78rem; }
+.md-typeset .admonition, .md-typeset details { border-radius: 8px; }
+
+/* 原文：保留宋体以区分引文，配色现代 */
 .md-typeset .yuanwen {
-  font-size: 1.15em;
+  font-family: var(--yuanwen-font);
+  font-size: 1.2em;
   font-weight: 600;
-  border-left: 4px solid var(--md-accent-fg-color);
-  padding: 0.6em 1em;
-  margin: 1.2em 0;
-  background: var(--md-code-bg-color);
+  line-height: 2;
+  letter-spacing: .06em;
+  border-left: 3px solid var(--md-accent-fg-color);
+  border-radius: 0 8px 8px 0;
+  padding: .8em 1.2em;
+  margin: 1.4em 0;
+  background: var(--yuanwen-bg);
 }

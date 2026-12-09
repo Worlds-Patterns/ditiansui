@@ -21,15 +21,17 @@ theme:
     - content.action.edit
     - content.footnote.tooltips
   palette:
-    - scheme: default
-      primary: brown
-      accent: deep orange
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: 切换到夜间模式
-    - scheme: slate
-      primary: brown
-      accent: deep orange
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: 切换到日间模式
