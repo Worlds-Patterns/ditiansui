@@ -1,8 +1,12 @@
-# 滴天髓研读
+# 滴天髓：结构化研读 / Di Tian Sui: A Structural Reading
 
-《滴天髓》原文、校勘、注释与研读笔记。属于 [Worlds Patterns](https://github.com/Worlds-Patterns) 古籍研究项目。
+把《滴天髓》作为一个前现代符号规则系统来研读：文献、结构与规则。中英双语。
 
-在线阅读：<https://sundekun.com/ditiansui/>（启用 GitHub Pages 与域名后生效）
+Reading the *Di Tian Sui* as a pre-modern symbolic rule system: text, structure, and rules. Chinese and English.
+
+属于 [Worlds Patterns](https://github.com/Worlds-Patterns) 古籍研究项目。
+
+在线阅读：<https://sundekun.com/ditiansui/>
 
 ## 目录结构
 
@@ -13,6 +17,10 @@ docs/
   liuqin/           六亲论
   guide/            写作指南与篇目模板
   about.md          关于
+  method.md         方法与边界
+  formal.md         形式结构
+  *.en.md           英文版
+formal/structure.py 形式结构断言的机器验证（CI 中运行）
 mkdocs.yml          站点配置与导航
 .github/workflows/  推送到 main 后自动构建并发布到 GitHub Pages
 ```

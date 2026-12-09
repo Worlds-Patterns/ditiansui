@@ -1,11 +1,11 @@
-site_name: 滴天髓研读
-site_description: 《滴天髓》原文、注释与个人研读笔记
+site_name: 滴天髓：结构化研读
+site_description: 把《滴天髓》作为一个前现代符号规则系统来研读：文献、结构与规则
 site_author: Worlds Patterns
 site_url: https://sundekun.com/ditiansui/
 repo_url: https://github.com/Worlds-Patterns/ditiansui
 repo_name: Worlds-Patterns/ditiansui
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; Worlds Patterns · 正文 CC BY-NC-SA 4.0
+copyright: Copyright &copy; Worlds Patterns · CC BY-NC-SA 4.0
 
 theme:
   name: material
@@ -39,11 +39,42 @@ theme:
 
 extra_css:
   - assets/extra.css
+  - assets/katex/katex.min.css
+
+extra_javascript:
+  - assets/katex.js
+  - assets/katex/katex.min.js
+  - assets/katex/contrib/auto-render.min.js
 
 plugins:
   - search:
-      lang: zh
+      lang: [zh, en]
       separator: '[\s​\-]'
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: zh
+          default: true
+          name: 中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: "Di Tian Sui: A Structural Reading"
+          site_description: "Reading the Di Tian Sui as a pre-modern symbolic rule system: text, structure, and rules"
+          nav_translations:
+            首页: Home
+            方法与边界: Scope & Method
+            形式结构: Formal Structure
+            通神论: Tongshen Lun (Principles)
+            天道: The Way of Heaven
+            六亲论: Liuqin Lun (Applications)
+            写作指南: Contributor Guide
+            篇目模板: Chapter Template
+            关于: About
 
 markdown_extensions:
   - admonition
@@ -54,6 +85,8 @@ markdown_extensions:
   - tables
   - toc:
       permalink: "¶"
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.tabbed:
@@ -61,6 +94,8 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
+  - 方法与边界: method.md
+  - 形式结构: formal.md
   - 通神论:
       - tongshen/index.md
       - 天道: tongshen/01-tiandao.md
