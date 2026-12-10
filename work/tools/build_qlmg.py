@@ -19,7 +19,7 @@ for n in (1, 2, 3, 4):
     t = open(os.path.join(part_dir, f"part-{n}.md"), encoding="utf-8").read().strip("\n")
     if "<!-- 承上页 -->" in t[:120]:
         first = re.search(r"^(<!-- p:[^>]*-->\n)?::: 命例", t, re.M).start()
-        cont = t[:first].replace("<!-- 承上页 -->", "").strip("\n")
+        cont = t[:first].replace("<!-- 承上页 -->\n", "").replace("<!-- 承上页 -->", "").strip("\n")
         t = t[first:]
         assert "<!-- 续下页 -->" in text[-200:], f"part-{n}: 上一部分末尾没有续下页"
         i = text.rindex("<!-- 续下页 -->")
@@ -57,6 +57,46 @@ for name, t in parts.items():
     open(os.path.join(repo, "trad", name), "w", encoding="utf-8").write(t)
     open(os.path.join(repo, "simp", t2s(name)), "w", encoding="utf-8").write(simp(t))
 print("命例", k, "；繁体字数", sum(len(re.findall(r"[㐀-鿿]", t)) for t in parts.values()))
+
+
+# ---- English: same joins and numbering as the Chinese
+def merge_en():
+    text = ""
+    for n in (1, 2, 3, 4):
+        f = os.path.join(part_dir, f"en-{n}.md")
+        if not os.path.exists(f):
+            return None
+        t = open(f, encoding="utf-8").read().strip("\n")
+        if "<!-- 承上页 -->" in t[:120]:
+            first = re.search(r"^(<!-- p:[^>]*-->\n)?::: 命例", t, re.M).start()
+            cont = t[:first].replace("<!-- 承上页 -->\n", "").replace("<!-- 承上页 -->", "").strip("\n")
+            cont = re.sub(r"\A((?:<!--[^>]*-->\s*)*)…\s*", r"\1", cont)
+            t = t[first:]
+            i = text.rindex("<!-- 续下页 -->")
+            head = re.sub(r"\s*…\s*\Z", " ", text[:i].rstrip("\n") + "\n") if text[:i].rstrip().endswith("…") else text[:i]
+            text = head + cont + text[i + len("<!-- 续下页 -->"):]
+        text += ("\n\n" if text else "") + t
+    assert "承上页" not in text and "续下页" not in text
+    k = 0
+    def renum(m):
+        nonlocal k
+        k += 1
+        return f"::: 命例 QLMG·1·{k:02d}"
+    text = re.sub(r"^::: 命例 \S+", renum, text, flags=re.M)
+    first = re.search(r"^(<!-- p:1 -->\n(?:<!--[^>]*-->\n)*)?::: 命例", text, re.M).start()
+    back = text.index("## Appendix")
+    pre = re.sub(r"^Preface\n", "", text[:first].strip(), flags=re.M)
+    os.makedirs(os.path.join(repo, "en"), exist_ok=True)
+    out = {"00-preface.md": "# Preface\n\n" + pre + "\n",
+           "01-cases.md": "# Qianli Minggao (千里命稿), Volume 1\n\n" + text[first:back].strip() + "\n",
+           "99-back-matter.md": "# Notices at the end of the book and colophon\n\n" + text[back:].split("\n", 1)[1].strip() + "\n"}
+    for name, s in out.items():
+        open(os.path.join(repo, "en", name), "w", encoding="utf-8").write(s)
+    return k
+
+
+ke = merge_en()
+print("英译命例", ke)
 
 if public:
     old = open(public, encoding="utf-8").read()
