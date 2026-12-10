@@ -65,7 +65,7 @@ def tidy(text):
         if i % 2:                         # chart header: leave as is
             out.append(seg); continue
         # a 疑 comment sitting between a paragraph's lines: move it after the paragraph
-        seg = re.sub(r"^(<!-- 疑[^>]*-->)\n((?=[^\n<:#])(?:(?!\n\n).)+)", lambda m: m.group(2) + "\n" + m.group(1), seg, flags=re.M | re.S)
+        seg = re.sub(r"^(<!-- (?:疑|已核)[^>]*-->)\n((?=[^\n<:#])(?:(?!\n\n).)+)", lambda m: m.group(2) + "\n" + m.group(1), seg, flags=re.M | re.S)
         # page marker on its own line inside a paragraph -> inline (no line break inside CJK text)
         seg = re.sub(r"(?<=[^\n>])\n(" + PM + r")\n(?=[^\n<:#])", r"\1", seg)
         seg = re.sub(r"(?<=[^\n>])\n(" + PM + r")(?=[^\n])", r"\1", seg)
@@ -101,7 +101,8 @@ def split_chapters(text):
                 continue
             body, carry = close()
             if cur is None:
-                front = body
+                front = body + "\n" + "\n".join(carry)
+                carry = []
             else:
                 out.append([cur, body])
             cur, buf = base, carry + [""]
@@ -111,7 +112,8 @@ def split_chapters(text):
         buf.append(line)
     if cur:
         out.append([cur, close()[0]])
-    page, res = None, []
+    fm = re.findall(r"<!-- p:(.*?) -->", front if isinstance(front, str) else "")
+    page, res = (fm[-1] if fm else None), []
     for head, body in out:
         marks = re.findall(r"<!-- p:(.*?) -->", body)
         starts_with_mark = re.match(r"\s*(?:## [^\n]*\s*)?<!-- p:", body) is not None
@@ -122,7 +124,15 @@ def split_chapters(text):
     return front, res
 
 
+JIAOKAN = []
+
+
 def main():
+    jk_path = os.path.join(sys.argv[1], "jiaokan.tsv")
+    if os.path.exists(jk_path):
+        for line in open(jk_path, encoding="utf-8"):
+            if line.strip() and not line.startswith("#"):
+                JIAOKAN.append((line.rstrip("\n").split("\t") + [""] * 5)[:5])
     batch_dir, rec_path, out_dir = sys.argv[1:4]
     recs = [r for r in json.load(open(rec_path, encoding="utf-8")) if r["type"] == "case"]
     by_no = {r["no"]: r for r in recs}
@@ -185,10 +195,14 @@ def main():
             m = re.match(r"<!-- p:(.*?) -->", tok)
             if m:
                 pg = m.group(1)
-            elif tok.startswith("<!-- 疑") or tok.startswith("<!-- 本页") or tok.startswith("<!-- 盘面"):
+            elif tok.startswith(("<!-- 疑", "<!-- 本页", "<!-- 盘面", "<!-- 已核")):
                 doubts.append((cc, head, pg, tok[4:-3].strip()))
-        body = re.sub(r"\n?<!-- (?:疑|本页)[^>]*-->", "", body)
+        body = re.sub(r"\n?<!-- (?:疑|本页|已核)[^>]*-->", "", body)
         body = re.sub(r"\n{3,}", "\n\n", body)
+        jk = [r for r in JIAOKAN if r[0] == cc]
+        if jk:
+            body += ("\n\n## 校勘记\n\n底本如此，照录未改；右栏是可能的本字，供参考。\n\n| 底本页 | 底本作 | 疑当作 | 说明 |\n|---|---|---|---|\n"
+                     + "\n".join(f"| {r[1]} | {r[2]} | {r[3]} | {r[4]} |" for r in jk))
         src = (f"底本：《滴天髓阐微》1947 年上海大东书局本，{first}" + (f" 至 {last}" if last != first else "")
                + "。文字与句读照录底本；小字方框为底本页码。")
         open(os.path.join(out_dir, f"{cc}-{SLUG[head]}.md"), "w", encoding="utf-8").write(
