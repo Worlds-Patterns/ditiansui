@@ -155,7 +155,7 @@ def main():
     by_p = {}
     for r in recs:
         by_p.setdefault(r["p"], []).append(r)
-    text = tidy(load(batch_dir)).replace("淸", "清").replace("靑", "青").replace("尅", "剋")   # 底本只有一种字模（克+刂），各批录入写法不一
+    text = tidy(load(batch_dir)).replace("淸", "清").replace("靑", "青").replace("尅", "剋").replace("熖", "焰")   # 底本只有一种字模（克+刂），各批录入写法不一
     text = JUANDUAN.sub(lambda m: "〔卷端題：" + "　".join(m.groups()) + "〕\n{ .src-line }", text)
     front, chapters = split_chapters(text)
     os.makedirs(out_dir, exist_ok=True)
@@ -214,7 +214,7 @@ def main():
                 pg = m.group(1)
             elif tok.startswith(("<!-- 疑", "<!-- 本页", "<!-- 盘面", "<!-- 已核")):
                 doubts.append((cc, head, pg, tok[4:-3].strip()))
-        body = re.sub(r"\n?<!-- (?:疑|本页|已核)[^>]*-->", "", body)
+        body = re.sub(r"\n?<!-- (?:疑|本页|已核|底本|上一)[^>]*-->", "", body)
         body = re.sub(r"\n{3,}", "\n\n", body)
         jk = [r for r in JIAOKAN if r[0] == cc]
         if jk:
