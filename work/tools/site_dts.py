@@ -15,11 +15,13 @@ sys.path.insert(0, os.path.join(site, "hooks"))
 from t2s import t2s
 
 ts = os.path.join(site, "docs/ditiansui/tongshen")
-for f in glob.glob(os.path.join(ts, "[0-9][0-9]-*.md")):
+lq = os.path.join(site, "docs/ditiansui/liuqin")
+part = lambda cc: m.get("parts", {}).get(cc, "tongshen")
+for f in glob.glob(os.path.join(ts, "[0-9][0-9]-*.md")) + glob.glob(os.path.join(lq, "[0-9][0-9]-*.md")):
     os.remove(f)
 for cc in chs:
     if cc in m["pages"]:
-        shutil.copy(os.path.join(stage, m["pages"][cc] + ".md"), ts)
+        shutil.copy(os.path.join(stage, m["pages"][cc] + ".md"), lq if part(cc) == "liuqin" else ts)
 
 fp = os.path.join(site, "docs/ditiansui/fupan")
 shutil.rmtree(fp, ignore_errors=True)
@@ -53,6 +55,23 @@ en = os.path.join(ts, "index.en.md")
 if os.path.exists(en):
     os.remove(en)
 
+# ---- 六亲论 index
+LQ = ["夫妻", "子女", "父母", "兄弟", "何知章", "女命章", "小儿", "才德", "奋郁", "恩怨", "闲神", "从象", "化象", "假从", "假化",
+      "顺局", "反局", "战局", "合局", "君象", "臣象", "母象", "子象", "性情", "疾病", "出身", "地位", "岁运", "贞元"]
+lq_chs = [cc for cc in chs if cc in m["pages"] and part(cc) == "liuqin"]
+if lq_chs:
+    rows = ["| # | 篇目 | 底本页 | 命例 |", "|---|------|--------|------|"]
+    for i, name in enumerate(LQ, 1):
+        cc = f"{34 + i:02d}"
+        if cc in lq_chs and cc in idx:
+            _, head, first, last, n, _ = idx[cc]
+            rows.append(f"| {i} | [{t2s(head)}]({m['pages'][cc]}.md) | {first}" + (f" – {last}" if last != first else "") + f" | {n or '—'} |")
+        else:
+            rows.append(f"| {i} | {name} | 待录 | |")
+    open(os.path.join(lq, "index.md"), "w", encoding="utf-8").write(
+        "# 六亲论\n\n六亲论由理入事，论夫妻、子女、父母、兄弟及性情、疾病、出身、岁运等人事之应。篇目与次序依底本（《滴天髓阐微》1947 年大东书局本卷三、卷四）。"
+        "命例编号接通神论之后，自第 35 篇起。版本与录入体例见[导读](../index.md#底本与体例)。\n\n" + "\n".join(rows) + "\n")
+
 # ---- 复盘 index
 lines = ["# 命例复盘", "",
          "作者对《滴天髓阐微》书中命例的逐例复盘。每篇六段：原批判断逻辑、八字原局核心做功方式、功用神判断、各步大运喜忌判断、总体八字评价、特别标出。",
@@ -73,11 +92,14 @@ open(os.path.join(fp, "index.md"), "w", encoding="utf-8").write("\n".join(lines)
 
 # ---- nav
 y = open(os.path.join(site, "mkdocs.yml"), encoding="utf-8").read()
-a = y.index("          - 通神论:\n"); b = y.index("          - 六亲论:\n")
+a = y.index("          - 通神论:\n"); b = y.index("      - 千里命稿:\n")
 nav = "          - 通神论:\n              - ditiansui/tongshen/index.md\n"
 for cc in chs:
-    if cc in m["pages"]:
+    if cc in m["pages"] and part(cc) == "tongshen":
         nav += f"              - ditiansui/tongshen/{m['pages'][cc]}.md\n"
+nav += "          - 六亲论:\n              - ditiansui/liuqin/index.md\n"
+for cc in lq_chs:
+    nav += f"              - ditiansui/liuqin/{m['pages'][cc]}.md\n"
 if rvs:
     nav += "          - 命例复盘: ditiansui/fupan/index.md\n"
 y = y[:a] + nav + y[b:]

@@ -27,6 +27,14 @@ OVERRIDE = {"戊申 戊午 戊子 戊午": ("09-09", "作者文件作 戊申 戊
             "癸酉 甲子 戊子 壬子": ("17-12", "作者文件作 癸酉 甲子 戊子 戊午；底本（卷二·四二）时柱作壬子")}
 NUM = {h: i + 1 for i, (h, _) in enumerate(CHAPTERS)}
 SLUG = {h: s for h, s in CHAPTERS}
+# 六親論: numbered on from 35 in printed order; slugs by name
+LIUQIN = {"夫妻": "fuqi", "子女": "zinv", "父母": "fumu", "兄弟": "xiongdi", "何知章": "hezhi", "女命章": "nvming",
+          "小兒": "xiaoer", "才德": "caide", "奮鬱": "fenyu", "恩怨": "enyuan", "閑神": "xianshen", "從象": "congxiang",
+          "化象": "huaxiang", "假從": "jiacong", "假化": "jiahua", "順局": "shunju", "反局": "fanju", "戰局": "zhanju",
+          "合局": "heju", "君象": "junxiang", "臣象": "chenxiang", "母象": "muxiang", "子象": "zixiang",
+          "性情": "xingqing", "疾病": "jibing", "出身": "chushen", "地位": "diwei", "歲運": "suiyun", "貞元": "zhenyuan"}
+PART = {h: "tongshen" for h, _ in CHAPTERS}
+JUANDUAN = re.compile(r"(誠意伯[祕秘]授天官五星[玄元][澈徹]通旨)\n+(滴天髓闡微)\n+(任鐵樵增注　李雨田校訂)")
 GZ = r"[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥]"
 PM = r"<!-- p:[^>]*? -->"
 
@@ -78,12 +86,13 @@ def tidy(text):
 
 def split_chapters(text):
     """-> front, [(heading, body, first_page, last_page)]; 方局（上）/（下） fold into 方局."""
-    out, cur, buf, front = [], None, [], []
+    out, cur, buf, front, part = [], None, [], [], "tongshen"
 
     def close():
         nonlocal buf
         carry = []
-        while buf and (not buf[-1].strip() or re.fullmatch(PM, buf[-1].strip())):
+        while buf and (not buf[-1].strip() or re.fullmatch(PM, buf[-1].strip())
+                       or buf[-1].startswith("〔卷端題") or buf[-1].strip() == "{ .src-line }"):
             line = buf.pop()
             if line.strip():
                 carry.insert(0, line)
@@ -92,6 +101,7 @@ def split_chapters(text):
     for line in text.split("\n"):
         m = re.match(r"^## +(.*?)\s*$", line)
         if re.match(r"^# ", line):
+            part = "liuqin" if "六親" in line else "tongshen"
             continue                      # part heading (通神論 / 六親論) is carried by the nav
         if m:
             name = m.group(1)
@@ -106,6 +116,12 @@ def split_chapters(text):
             else:
                 out.append([cur, body])
             cur, buf = base, carry + [""]
+            if part == "liuqin" and base not in NUM:
+                NUM[base] = max(NUM.values()) + 1
+                SLUG[base] = LIUQIN.get(base, f"lq{NUM[base]}")
+                if base not in LIUQIN:
+                    print(f"! 六親論未登记的章名：{base}")
+            PART.setdefault(base, part)
             if base != name:
                 buf += [f"## {name}", ""]
             continue
@@ -139,7 +155,8 @@ def main():
     by_p = {}
     for r in recs:
         by_p.setdefault(r["p"], []).append(r)
-    text = tidy(load(batch_dir)).replace("淸", "清").replace("靑", "青")
+    text = tidy(load(batch_dir)).replace("淸", "清").replace("靑", "青").replace("尅", "剋")   # 底本只有一种字模（克+刂），各批录入写法不一
+    text = JUANDUAN.sub(lambda m: "〔卷端題：" + "　".join(m.groups()) + "〕\n{ .src-line }", text)
     front, chapters = split_chapters(text)
     os.makedirs(out_dir, exist_ok=True)
     mapping, used, report, pages, hold, doubts, index = {}, set(), [], {}, {}, [], []
@@ -208,7 +225,8 @@ def main():
         open(os.path.join(out_dir, f"{cc}-{SLUG[head]}.md"), "w", encoding="utf-8").write(
             f"---\ntitle: {t2s(head)}\n底本: 繁体\n---\n\n# {head}\n\n{src}\n{{ .src-line }}\n\n{body}\n")
         index.append((cc, head, first, last, len(new), len(want) - len(missing)))
-    json.dump({"front": front, "charts": mapping, "pages": pages, "hold": hold, "doubts": doubts, "index": index},
+    json.dump({"front": front, "charts": mapping, "pages": pages, "hold": hold, "doubts": doubts, "index": index,
+               "parts": {f"{NUM[h]:02d}": PART[h] for h in PART if h in NUM}},
               open(os.path.join(out_dir, "map.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("\n".join(report))
     print("总计：", len(mapping), "造；作者复盘对上", len(used), "/", len(recs), "；暂缓", hold)
