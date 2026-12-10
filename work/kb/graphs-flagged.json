@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DTS·04·01",
+  "step": "A4",
+  "quote": "然五行無土",
+  "check": {
+   "type": "无",
+   "phase": "土"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：午中己"
+ },
+ {
+  "id": "DTS·06·02",
+  "step": "A5",
+  "quote": "水勢雖旺、喜無金",
+  "check": {
+   "type": "无",
+   "phase": "金"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：丑中辛"
+ },
+ {
+  "id": "DTS·08·02",
+  "step": "A4",
+  "quote": "無土砥定、似乎不美",
+  "check": {
+   "type": "无",
+   "phase": "土"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：巳中戊、寅中戊、申中戊"
+ },
+ {
+  "id": "DTS·08·12",
+  "step": "A7",
+  "quote": "五行無木",
+  "check": {
+   "type": "无",
+   "phase": "木"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：辰中乙"
+ }
+]

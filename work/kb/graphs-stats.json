@@ -1,0 +1,36 @@
+{
+ "cases": 24,
+ "counts": {
+  "author_steps": 310,
+  "author_quote_ok": 310,
+  "with_premises": 125,
+  "rules": 92,
+  "rules_explicit": 18,
+  "rules_partial": 81,
+  "recon": 144,
+  "recon_quote_ok": 144,
+  "modern": 79,
+  "modern_quote_ok": 79,
+  "author_yongshen_stated": 20,
+  "differs_补充": 54,
+  "open_questions": 40,
+  "rules_yes": 8,
+  "rules_no": 3
+ },
+ "kinds": {
+  "structural": 79,
+  "symbolic": 8,
+  "strength": 37,
+  "mechanism": 43,
+  "outcome": 18,
+  "conclusion": 13,
+  "doctrine": 30,
+  "luck": 55,
+  "yongshen": 27
+ },
+ "structural_checks": {
+  "satisfied": 65,
+  "conflicting": 4
+ },
+ "quote_failures": 0
+}

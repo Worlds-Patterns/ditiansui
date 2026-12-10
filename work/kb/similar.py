@@ -17,7 +17,7 @@ import os
 import sys
 from itertools import combinations
 
-from facts import GAN, GAN_WX, GODS, HIDDEN, ZHI, ten_god
+from facts import GAN, GAN_WX, GODS, HIDDEN, ZHI, ten_god  # noqa: F401
 
 POSN = ["年干", "月干", "时干", "年支", "月支", "日支", "时支"]
 W = [1.0, 1.5, 1.5, 1.0, 3.0, 1.5, 1.5]          # 建模选择：月支（月令）最重，年柱最轻
@@ -57,6 +57,31 @@ def luck_score(a: list, b: list) -> float:
         for x, y in ((g1, g2), (z1, z2)):
             s += 0.5 * (1.0 if x == y else 0.5 if GROUP[x] == GROUP[y] else 0.0)
     return s / n
+
+
+SEASON = {b: "春夏秋冬"[((i - 2) % 12) // 3] for i, b in enumerate(ZHI)}      # 寅卯辰春 巳午未夏 申酉戌秋 亥子丑冬
+REGION = {b: "东南西北"[((i - 2) % 12) // 3] for i, b in enumerate(ZHI)}      # 大运所走的方：东方木 南方火 西方金 北方水
+LEVELS = ["", "同五行日主同季", "同日干同季", "同日干同月令", "月柱日柱同", "四柱全同"]
+
+
+def level(p: list, q: list) -> int:
+    """两盘相近到哪一层（0–5）。第 2 层「同日干同季」就是复盘标题的写法（如「甲木孟夏造」）。"""
+    if p[:3] == q[:3] and (len(p) < 4 or len(q) < 4 or p[3] == q[3]) and len(p) == len(q): return 5
+    if p[1] == q[1] and p[2] == q[2]: return 4
+    if p[2][0] == q[2][0] and p[1][1] == q[1][1]: return 3
+    if p[2][0] == q[2][0] and SEASON[p[1][1]] == SEASON[q[1][1]]: return 2
+    if GAN_WX[p[2][0]] == GAN_WX[q[2][0]] and SEASON[p[1][1]] == SEASON[q[1][1]]: return 1
+    return 0
+
+
+def regions(luck: list, n=6) -> str:
+    """前几步大运各走哪一方，如「东东北北北西」。"""
+    return "".join(REGION[x[1]] for x in luck[:n])
+
+
+def region_overlap(a: list, b: list, n=6) -> float:
+    ra, rb = regions(a, n), regions(b, n); k = min(len(ra), len(rb))
+    return sum(x == y for x, y in zip(ra, rb)) / k if k else 0.0
 
 
 def kind(p: list, q: list) -> str:
@@ -114,6 +139,23 @@ if __name__ == "__main__":
     kinds = {}
     for r in pairs: kinds[r["kind"] or "（仅分数相近）"] = kinds.get(r["kind"] or "（仅分数相近）", 0) + 1
     print(f"{len(cases)} cases; {len(pairs)} pairs with natal ≥ 0.75;", kinds)
+    # 分层找：原局相近（同日干同季以上）而大运相反（顺逆不同，所走的方几乎不重合）
+    lv = []
+    for a, b in combinations(cases, 2):
+        L = level(a["pillars"], b["pillars"])
+        if L >= 2:
+            lv.append(dict(a=a["id"], b=b["id"], level=L, level_name=LEVELS[L], natal=round(score(a["sig"], b["sig"]), 3),
+                           same_direction=a["forward"] == b["forward"], regions_a=regions(a["luck"]), regions_b=regions(b["luck"]),
+                           region_overlap=round(region_overlap(a["luck"], b["luck"]), 2), pa=" ".join(a["pillars"]), pb=" ".join(b["pillars"]),
+                           ta=a["tier"], tb=b["tier"], wa=a["who"], wb=b["who"]))
+    lv.sort(key=lambda r: (-r["level"], r["region_overlap"], -r["natal"]))
+    json.dump(lv, open("similar-levels.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    cnt = {}
+    for r in lv: cnt[r["level_name"]] = cnt.get(r["level_name"], 0) + 1
+    opp = [r for r in lv if not r["same_direction"] and r["region_overlap"] <= 0.34]
+    print("分层：", cnt, "| 其中大运相反的", len(opp))
+    for r in opp[:14]:
+        print(f"  [{r['level_name']}] {r['a']} {r['pa']} 运{r['regions_a']} ({r['ta']}) ~ {r['b']} {r['pb']} 运{r['regions_b']} ({r['tb']})")
     div = [r for r in pairs if r["natal"] >= 0.85 and r["luck"] <= 0.35]
     print("原局相近、大运不同（natal ≥ 0.85, luck ≤ 0.35）:", len(div))
     for r in div[:12]:
