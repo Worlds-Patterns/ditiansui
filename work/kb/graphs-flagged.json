@@ -64,5 +64,60 @@
   },
   "result": "conflicting",
   "why": "字面没有，但藏干有：寅中戊、午中己"
+ },
+ {
+  "id": "DTS·10·09",
+  "step": "A4",
+  "quote": "四柱無金",
+  "check": {
+   "type": "无",
+   "phase": "金"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：戌中辛"
+ },
+ {
+  "id": "DTS·10·09",
+  "step": "A5",
+  "quote": "五行無火",
+  "check": {
+   "type": "无",
+   "phase": "火"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：未中丁、戌中丁"
+ },
+ {
+  "id": "DTS·10·13",
+  "step": "A4",
+  "quote": "惜無水、肅殺之氣太銳",
+  "check": {
+   "type": "无",
+   "phase": "水"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：申中壬、辰中癸"
+ },
+ {
+  "id": "DTS·10·14",
+  "step": "A7",
+  "quote": "丙、原局無食傷之化",
+  "check": {
+   "type": "无",
+   "phase": "木"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：亥中甲"
+ },
+ {
+  "id": "DTS·10·18",
+  "step": "A2",
+  "quote": "官星不見",
+  "check": {
+   "type": "无",
+   "phase": "火"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：戌中丁"
  }
 ]
