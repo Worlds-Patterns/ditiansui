@@ -73,14 +73,17 @@ if lq_chs:
         "命例编号接通神论之后，自第 35 篇起。版本与录入体例见[导读](../index.md#底本与体例)。\n\n" + "\n".join(rows) + "\n")
 
 # ---- 复盘 index
-lines = ["# 命例复盘", "",
+lines = ["---", "hide:", "  - toc", "---", "", "# 命例复盘", "",
          "作者对《滴天髓阐微》书中命例的逐例复盘。每篇六段：原批判断逻辑、八字原局核心做功方式、功用神判断、各步大运喜忌判断、总体八字评价、特别标出。",
-         "盘面与原批取自本站校定的底本文字；作者的判断与书不同之处在第六段标出。", ""]
+         "盘面与原批取自本站校定的底本文字；作者的判断与书不同之处在第六段标出。", "",
+         "每张卡是一例的提要：此人是谁、做到多高；复盘里「特别标出」的那一点；四柱，以及八步大运的起落。"
+         "曲线在上为吉、居中为平、在下为凶，是复盘对各步大运的判断，不是另外核实过的生平。卡片文字是对复盘的摘要，点卡片读全文。书中自己成对摆出来比较的命例（「只换一字」「大同小异」），见[对照命例](../duizhao.md)。", "",
+         "<!-- 复盘卡片 -->", "", "## 按章目录", ""]   # 卡片由站点的 hooks/cards.py 渲染，文字在 data/fupan-cards.yml
 for cc in rvs:
     files = sorted(glob.glob(os.path.join(fp, f"{cc}-*.md")))
     if not files:
         continue
-    lines += [f"## {t2s(idx[cc][1])} {{ #{cc} }}", "", "| 编号 | 命例 | 四柱 |", "|---|---|---|"]
+    lines += [f"### {t2s(idx[cc][1])} {{ #{cc} }}", "", "| 编号 | 命例 | 四柱 |", "|---|---|---|"]
     for f in files:
         t = open(f, encoding="utf-8").read()
         title = re.search(r"^# (.*)$", t, re.M).group(1)
@@ -102,6 +105,7 @@ for cc in lq_chs:
     nav += f"              - ditiansui/liuqin/{m['pages'][cc]}.md\n"
 if rvs:
     nav += "          - 命例复盘: ditiansui/fupan/index.md\n"
+    nav += "          - 对照命例: ditiansui/duizhao.md\n"
 y = y[:a] + nav + y[b:]
 open(os.path.join(site, "mkdocs.yml"), "w", encoding="utf-8").write(y)
 en_cases = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "en", "cases")

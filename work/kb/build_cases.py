@@ -13,6 +13,9 @@ for f in glob.glob(f"{SITE}/tongshen/*.md") + glob.glob(f"{SITE}/liuqin/*.md"):
         meta = {k.strip(): v.strip() for k, v in (l.split(":", 1) for l in m.group(2).split("\n") if ":" in l)}
         book[m.group(1)] = dict(meta=meta, text=m.group(3).strip(), file=os.path.relpath(f, SITE))
 drafts = {d["id"]: d for d in json.load(open(os.path.join(os.path.dirname(__file__) or ".", "drafts/cards.json"), encoding="utf-8"))}
+# 卡片文字逐条对照原文复核过一遍的版本（who/height/tier/life/特别标出/大运分段）；obs 仍取初稿
+for _id, _r in json.load(open(os.path.join(os.path.dirname(__file__) or ".", "drafts/cards-reviewed.json"), encoding="utf-8")).items():
+    drafts[_id].update(who=_r["who"], height=_r["height"], tier=_r["tier"], life=_r["life"], pt=_r["point_title"], pb=_r["point"], lg=_r["luck"])
 out, stat, flagged = [], collections.Counter(), []
 for f in sorted(glob.glob(f"{SITE}/fupan/[0-9]*-[0-9]*.md")):
     if f.endswith(".en.md"): continue
@@ -40,8 +43,8 @@ for f in sorted(glob.glob(f"{SITE}/fupan/[0-9]*-[0-9]*.md")):
         facts=dict(fx, luck_relations=dyn, _epistemic="mathematical / conventional（十神、五行为定义；藏干与刑害用通行表）"),
         claims_checked=dict(items=cl, _epistemic="textual_claim，逐条对事实层核对"),
         observations=dict(items=d.get("obs", []), _epistemic="textual_claim（原批所载生平；白话转述为草稿，引文逐字）", _status="draft"),
-        luck_judgements=dict(items=d.get("lg", []), _epistemic="modern_interpretation（复盘第 4 段的归纳）", _status="draft"),
-        summary=dict(who=d.get("who"), height=d.get("height"), tier=d.get("tier"), life=d.get("life"), point_title=d.get("pt"), point=d.get("pb"), _status="draft"),
+        luck_judgements=dict(items=d.get("lg", []), _epistemic="modern_interpretation（复盘第 4 段的归纳）", _status="model_reviewed"),
+        summary=dict(who=d.get("who"), height=d.get("height"), tier=d.get("tier"), life=d.get("life"), point_title=d.get("pt"), point=d.get("pb"), _status="model_reviewed（模型起草并对照原文复核，待作者过目）"),
     ))
 here = os.path.dirname(__file__) or "."
 with open(f"{here}/cases.jsonl", "w", encoding="utf-8") as o:
