@@ -119,5 +119,104 @@
   },
   "result": "conflicting",
   "why": "字面没有，但藏干有：戌中丁"
+ },
+ {
+  "id": "DTS·12·02",
+  "step": "A3",
+  "quote": "不知此造無印",
+  "check": {
+   "type": "无",
+   "phase": "木"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：未中乙"
+ },
+ {
+  "id": "DTS·15·01",
+  "step": "A6",
+  "quote": "然喜無金",
+  "check": {
+   "type": "无",
+   "phase": "金"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：戌中辛"
+ },
+ {
+  "id": "DTS·15·01",
+  "step": "A8",
+  "quote": "更妙無水",
+  "check": {
+   "type": "无",
+   "phase": "水"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：辰中癸"
+ },
+ {
+  "id": "DTS·18·01",
+  "step": "A3",
+  "quote": "喜其無土",
+  "check": {
+   "type": "无",
+   "phase": "土"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：巳中戊、午中己"
+ },
+ {
+  "id": "DTS·18·02",
+  "step": "A4",
+  "quote": "局中無木",
+  "check": {
+   "type": "无",
+   "phase": "木"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：未中乙"
+ },
+ {
+  "id": "DTS·19·03",
+  "step": "A2",
+  "quote": "五行無土",
+  "check": {
+   "type": "无",
+   "phase": "土"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：午中己"
+ },
+ {
+  "id": "DTS·21·14",
+  "step": "A4",
+  "quote": "五行無木",
+  "check": {
+   "type": "无",
+   "phase": "木"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：亥中甲、辰中乙"
+ },
+ {
+  "id": "DTS·21·15",
+  "step": "A6",
+  "quote": "更妙無金",
+  "check": {
+   "type": "无",
+   "phase": "金"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：戌中辛"
+ },
+ {
+  "id": "DTS·21·21",
+  "step": "A7",
+  "quote": "更妙無金",
+  "check": {
+   "type": "无",
+   "phase": "金"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：巳中庚"
  }
 ]

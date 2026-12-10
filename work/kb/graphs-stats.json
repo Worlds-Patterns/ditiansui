@@ -1,37 +1,38 @@
 {
- "cases": 72,
+ "cases": 144,
  "counts": {
-  "author_steps": 837,
-  "author_quote_ok": 837,
-  "with_premises": 364,
-  "rules": 268,
-  "rules_explicit": 50,
-  "rules_partial": 228,
-  "recon": 427,
-  "recon_quote_ok": 427,
-  "modern": 252,
-  "modern_quote_ok": 252,
-  "author_yongshen_stated": 51,
-  "differs_补充": 175,
-  "open_questions": 121,
-  "rules_yes": 35,
-  "rules_no": 5,
-  "differs_订正": 4
+  "author_steps": 1568,
+  "author_quote_ok": 1568,
+  "with_premises": 691,
+  "rules": 491,
+  "rules_explicit": 73,
+  "rules_partial": 439,
+  "recon": 721,
+  "recon_quote_ok": 721,
+  "modern": 442,
+  "modern_quote_ok": 442,
+  "author_yongshen_stated": 92,
+  "differs_补充": 281,
+  "open_questions": 167,
+  "rules_yes": 43,
+  "rules_no": 9,
+  "differs_订正": 7,
+  "differs_异议": 1
  },
  "kinds": {
-  "structural": 201,
-  "symbolic": 11,
-  "strength": 95,
-  "mechanism": 126,
-  "outcome": 52,
-  "conclusion": 43,
-  "doctrine": 62,
-  "luck": 189,
-  "yongshen": 58
+  "structural": 380,
+  "symbolic": 33,
+  "strength": 170,
+  "mechanism": 247,
+  "outcome": 97,
+  "conclusion": 80,
+  "doctrine": 86,
+  "luck": 394,
+  "yongshen": 81
  },
  "structural_checks": {
-  "satisfied": 164,
-  "conflicting": 11
+  "satisfied": 309,
+  "conflicting": 20
  },
  "quote_failures": 0
 }
