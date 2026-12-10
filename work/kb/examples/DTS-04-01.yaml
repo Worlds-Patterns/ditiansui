@@ -1,0 +1,103 @@
+# 示例：一个命例的推理图（手工搭的样板，供核对结构用；内容请以你的判断为准）
+# 三层分开放：author_stated 原批写出来的 / reconstructed 补出来的隐含步骤 / modern_interpretation 现代解释
+id: DTS·04·01
+input: {pillars: [辛卯, 丁酉, 庚午, 丙子], sex: 乾, luck: [丙申, 乙未, 甲午, 癸巳, 壬辰, 辛卯, 庚寅, 己丑]}
+facts_ref: cases.jsonl#DTS·04·01            # 十神、藏干、冲合等确定性事实由程序算出，不在这里手写
+
+author_stated:                               # 任铁樵原批。每一步都带逐字引文
+  - id: A1
+    claim: 天干是庚辛（金）配丙丁（火）
+    quote: 天干庚辛丙丁、正配火煉秋金
+    kind: structural                         # 可直接对事实层核对
+    check: {result: satisfied}
+  - id: A2
+    claim: 地支子午卯酉，四正俱全
+    quote: 地支子午卯酉、又配坎離震兌、支全四正
+    kind: structural
+    check: {result: satisfied}
+  - id: A3
+    claim: 五行无土
+    quote: 然五行無土
+    kind: structural
+    check: {result: conflicting, why: 字面无土；但日支午中藏己土}
+  - id: A4
+    claim: 虽生于秋天（金当令），不按身旺论
+    quote: 雖誕秋令、不作旺論
+    kind: judgement
+    premises: [A3]
+    rule: RULE-STRENGTH-001
+  - id: A5
+    claim: 子午相冲
+    quote: 最喜子午逢沖
+    kind: structural
+    check: {result: satisfied, where: [时支子, 日支午], adjacent: true}
+  - id: A6
+    claim: 子水克午火，午火就不去破酉金，酉金足以辅助日主
+    quote: 水剋火、使午火不破酉金、足以輔主
+    kind: judgement
+    premises: [A5]
+    rule: RULE-CLASH-002
+  - id: A7
+    claim: 卯酉相冲
+    quote: 更妙卯酉逢沖
+    kind: structural
+    check: {result: satisfied, where: [年支卯, 月支酉], adjacent: true}
+  - id: A8
+    claim: 酉金克卯木，卯木就不去助午火，制伏得当
+    quote: 金克木、則卯木不助午火、制伏得宜
+    kind: judgement
+    premises: [A7]
+    rule: RULE-CLASH-002
+  - id: A9
+    claim: 卯酉为震兑、子午为坎离，水火既济
+    quote: 子午爲坎離、宰天地之中氣、且坎離得日月之正體、無消無滅、一潤一暄、坐下端門、水火既濟
+    kind: symbolic                           # 卦象类比（L6），不参与机器核对
+  - id: A10
+    claim: 所以天下归服、四海太平
+    quote: 所以八方賓服、四海攸同
+    kind: conclusion
+    premises: [A6, A8, A9]
+
+reconstructed:                               # 原批没有明写、由复盘补出来的步骤
+  - id: R1
+    claim: 火（丙丁透干、日支午）对月令酉金是威胁，酉金是日主的根
+    source: 复盘 §2「危机所在」
+    supports: A6
+  - id: R2
+    claim: 卯木若生午火，子水就制不住火
+    source: 复盘 §2
+    supports: A8
+  - id: R3
+    claim: 第一用神为酉金、辛金，第二用神为子水
+    source: 复盘 §3
+    note: 原批通篇没有出现「用神」二字
+
+modern_interpretation:                       # 现代类比，单独成层，不覆盖上面两层
+  - id: M1
+    claim: 所有的冲都在消灭忌神、保护用神，像一张权力制衡网络
+    source: 复盘 §6
+    about: [A6, A8]
+
+rules_invoked:
+  - id: REL-BRANCH-CLASH-01
+    statement: 六冲：子午、丑未、寅申、卯酉、辰戌、巳亥
+    epistemic: conventional
+    formalized: true
+  - id: RULE-CLASH-002
+    statement: 两支相冲时，五行相克的一方制住另一方（子冲午为水克火，酉冲卯为金克木）
+    epistemic: textual_claim
+    formalized: partial
+    pending: 谁制得住谁，原批没给条件；与力量、月令、远近的关系未形式化
+  - id: RULE-STRENGTH-001
+    statement: 日主得月令，本应以旺论；此处因「无土」不作旺论
+    epistemic: textual_claim
+    formalized: false
+    pending: 例外条件只见于这一句，未见书中给出一般规则
+
+observations:                                # 书载此人生平（见 cases.jsonl，同样逐字引文）
+  - {text: 乾隆皇帝, quote: 高宗純皇帝御造}
+
+open_questions:
+  - A3 与事实层不一致：午中藏己土。已抽到的 12 处「无某行」里有 7 处是字面无而藏干有（见 claims-flagged.md），
+    任铁樵说「无」时是否不计藏干里的非本气？这会影响 RULE-STRENGTH-001 怎么写。
+  - A9 的卦象类比在推理里起多大作用：是结论的前提，还是修辞？

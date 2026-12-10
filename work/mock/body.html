@@ -1,0 +1,198 @@
+<div class="shell">
+  <b>命例复盘 · 汇总页 mockup v2</b>
+  <div class="tabs" id="tabs">
+    <button data-v="A" class="on">卡片墙</button>
+    <button data-v="B">左列表 + 右预览</button>
+  </div>
+  <small>144 例全部是真实内容；「精炼版」和「人生结局」是待你审的草稿</small>
+</div>
+
+<div class="page">
+  <div class="kicker">📚 滴天髓阐微 · 命例复盘</div>
+  <h1>144 个人，144 条人生曲线</h1>
+  <p class="lead">每张卡片讲一个人：他是谁、做到多高，这个例子<b>特别在哪</b>，以及八步大运里哪几段顺、哪几段栽了。想细看再点开。</p>
+  <p class="why" id="why"></p>
+  <div id="view"></div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="预览"><button class="x" id="dx" aria-label="关闭">×</button><div class="pv" id="dpv"></div></aside>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const SITE = "https://sundekun.com/ditiansui/fupan/";
+const WX = { 木: "wood", 火: "fire", 土: "earth", 金: "metal", 水: "water" };
+const STEM = "甲乙丙丁戊己庚辛壬癸", BR = "子丑寅卯辰巳午未申酉戌亥";
+const stemPh = (s) => "木木火火土土金金水水"[STEM.indexOf(s)];
+const brPh = (b) => "水土木木土火火土金金土水"[BR.indexOf(b)];
+const col = (ph) => `var(--${WX[ph]})`;
+const TIERS = ["帝王将相", "高官", "中下级官员", "科名·读书人", "富商·富户", "平常", "困顿·破败", "夭折·凶亡", "未载"];
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+const state = { v: "A", q: "", ph: "", tier: "", ch: "", by: "ch", dense: false, sel: 0 };
+
+// 每步大运的吉/平/凶（没有讲到的为 null）
+function verdicts(r) {
+  const out = r.luck.map(() => null);
+  r.lg.forEach((g) => g.steps.forEach((s) => { const k = r.luck.indexOf(s); if (k >= 0) out[k] = g.v; }));
+  return out;
+}
+const Y = { 吉: 6, 平: 17, 凶: 28 };
+function curve(r, w = 8) {
+  const v = verdicts(r), pts = v.map((x, k) => (x ? [k + 0.5, Y[x]] : null));
+  let segs = [], cur = [];
+  pts.forEach((p) => { if (p) cur.push(p); else { if (cur.length) segs.push(cur); cur = []; } });
+  if (cur.length) segs.push(cur);
+  const path = (s) => s.map((p, i) => {
+    if (!i) return `M${p[0]} ${p[1]}`;
+    const q = s[i - 1], mx = (q[0] + p[0]) / 2;
+    return `C${mx} ${q[1]} ${mx} ${p[1]} ${p[0]} ${p[1]}`;
+  }).join("");
+  const area = (s) => path(s) + `L${s[s.length - 1][0]} 34L${s[0][0]} 34Z`;
+  return `<svg viewBox="0 0 ${w} 34" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="0" x2="${w}" y1="17" y2="17" stroke="#e6ebf5" stroke-dasharray="2 3" vector-effect="non-scaling-stroke"/>
+    ${segs.map((s) => `<path d="${area(s)}" fill="rgba(49,94,251,.08)"/><path d="${path(s)}" fill="none" stroke="#315efb" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`).join("")}
+  </svg>` + v.map((x, k) => (x ? `<u class="v${x}" style="left:${((k + 0.5) / w) * 100}%;top:${Y[x]}px"></u>` : "")).join("");
+}
+function luck(r) {
+  const v = verdicts(r);
+  return `<div class="luck">${curve(r)}${r.luck.map((x, k) => `<span class="${v[k] ? "v" + v[k] : "none"}">${x[0]}<br>${x[1]}</span>`).join("")}</div>`;
+}
+function pillars(r) {
+  return `<div class="pillars">` + r.p.map((x, i) =>
+    `<div class="pl${i === 2 ? " day" : ""}" title="${"年月日时"[i]}柱"><b style="--k:${col(stemPh(x[0]))}">${x[0]}</b><b style="--k:${col(brPh(x[1]))}">${x[1]}</b></div>`).join("") + `</div>`;
+}
+function chart(r) {
+  return `<div class="chart"><small>四柱（年月日时）</small><small>八步大运 · 每步约十年 →</small>${pillars(r)}${luck(r)}</div>`;
+}
+function stages(r) {
+  return `<ul class="stages">` + r.lg.map((g) => `<li><i class="v${g.v}">${g.v}</i><em>${esc(g.stage)} · ${g.steps.join(" ")}</em><b>${esc(g.note)}</b></li>`).join("") + `</ul>`;
+}
+function match(r) {
+  if (state.ph && r.phase !== state.ph) return false;
+  if (state.tier && r.tier !== state.tier) return false;
+  if (state.ch && r.chap !== state.ch) return false;
+  if (state.q) { const q = state.q.trim(); if (q && !(r.id + r.who + r.height + r.tier + r.life + r.pt + r.pb + r.stem + r.phase + r.season + r.p.join("") + r.luck.join("") + r.chap).includes(q)) return false; }
+  return true;
+}
+function card(r, i) {
+  return `<button class="card" data-i="${i}">
+    <div class="top"><span class="mono">${r.id}</span><span>${r.chap}</span><span class="tier">${r.tier}</span></div>
+    <div class="who"><h3>${esc(r.who)}</h3><span class="ht">${esc(r.height)}</span></div>
+    <p class="life">${esc(r.life)}</p>
+    <div class="pt"><small>特别标出</small><b>${esc(r.pt)}</b><p>${esc(r.pb)}</p></div>
+    ${chart(r)}
+    ${stages(r)}
+    <div class="foot" style="--c:${col(r.phase)}"><i></i>${r.stem}${r.phase}日主 · ${r.season}生${r.sex === "坤" ? " · 女" : ""}<a href="${SITE}${r.f}/" target="_blank" rel="noopener" data-stop>全文 →</a></div>
+  </button>`;
+}
+function preview(r, i, withNav) {
+  const obs = r.obs.length ? `<div class="sec"><h4><span>书</span>书里怎么说这个人（原文为证）</h4><ul class="obs">` + r.obs.map((o) => `<li><em>${esc(o.type)}</em><div>${esc(o.text)}${o.luck ? `（${o.luck}运）` : ""}<q>${esc(o.quote)}</q></div></li>`).join("") + `</ul></div>` : "";
+  return `<div class="top" style="display:flex;align-items:center;gap:10px;font-size:12px;color:var(--faint)"><span class="mono">${r.id} · ${r.chap}</span><span class="tier">${r.tier}</span>${withNav ? `<span class="nav"><button class="btn" data-go="-1">↑ 上一例</button><button class="btn" data-go="1">下一例 ↓</button></span>` : ""}</div>
+    <div class="who" style="margin-top:6px"><h3>${esc(r.who)}</h3><span class="ht">${esc(r.height)}</span></div>
+    <p class="life">${esc(r.life)}</p>
+    <div class="pt"><small>特别标出 · 精炼版</small><b>${esc(r.pt)}</b><p>${esc(r.pb)}</p>
+      <details><summary>看原文（完整版）</summary><div class="sec" style="margin-top:8px">${r.s6}</div></details></div>
+    ${chart(r)}
+    ${stages(r)}
+    ${obs}
+    <div class="sec"><h4><span>5</span>总体八字评价</h4>${r.s5}</div>
+    <div class="acts"><a class="btn pri" href="${SITE}${r.f}/" target="_blank" rel="noopener">读全文（六段）→</a></div>
+    <p class="rest">全文另有：原批判断逻辑 · 原局做功方式 · 功用神判断 · 各步大运喜忌（逐步细讲）</p>`;
+}
+function chips(label, key, opts) {
+  return `<div class="chips"><span>${label}</span>` + opts.map(([v, t, c, n]) =>
+    `<button class="chip${state[key] === v ? " on" : ""}" data-k="${key}" data-val="${v}" style="${c ? `--c:${c}` : ""}">${c ? "<i></i>" : ""}${t}${n != null ? `<em>${n}</em>` : ""}</button>`).join("") + `</div>`;
+}
+function toolbar() {
+  const n = (f) => D.filter(f).length;
+  const chs = [...new Set(D.map((r) => r.chap))];
+  return `<div class="bar">
+    <input type="search" id="q" placeholder="搜：尚书、破家、干支、关键词…" value="${esc(state.q)}">
+    ${chips("人生结局", "tier", TIERS.filter((t) => n((r) => r.tier === t)).map((t) => [t, t, "", n((r) => r.tier === t)]))}
+    ${chips("日主", "ph", Object.keys(WX).map((p) => [p, p, col(p), n((r) => r.phase === p)]))}
+    <select id="ch"><option value="">全部章节</option>${chs.map((c) => `<option${state.ch === c ? " selected" : ""}>${c}</option>`).join("")}</select>
+    ${state.v === "A" ? `<div class="seg" title="分组方式">${[["ch", "按书中章节"], ["tier", "按人生结局"]].map(([k, t]) => `<button data-by="${k}" class="${state.by === k ? "on" : ""}">${t}</button>`).join("")}</div>
+    <div class="seg" title="卡片显示多少">${[[false, "完整"], [true, "紧凑"]].map(([k, t]) => `<button data-dense="${k}" class="${state.dense === k ? "on" : ""}">${t}</button>`).join("")}</div>` : ""}
+    <span class="legend"><span class="v吉"><i></i>顺</span><span class="v平"><i></i>平</span><span class="v凶"><i></i>栽</span></span>
+    <span class="count" id="count"></span></div>`;
+}
+const WHY = {
+  A: "<b>卡片墙。</b>卡片的重心是蓝底那一块「特别标出」：一句话的论点 + 两三句解释。上面是这个人是谁、做到多高；下面是盘面和八步大运，曲线高 = 那段运顺，低 = 栽了，旁边一行写发生了什么。可以按书中章节排，也可以按人生结局分组。点卡片从右侧滑出完整内容。",
+  B: "<b>左列表 + 右预览。</b>像邮箱：左边每行是一个人和他的人生曲线，右边固定显示选中那一例。用 ↑ ↓ 键连续翻。",
+};
+function wire(root) {
+  const q = $("#q", root);
+  if (q) q.oninput = () => { state.q = q.value; body(); };
+  root.querySelectorAll(".chip").forEach((b) => (b.onclick = () => { state[b.dataset.k] = state[b.dataset.k] === b.dataset.val ? "" : b.dataset.val; render(); }));
+  const ch = $("#ch", root); if (ch) ch.onchange = () => { state.ch = ch.value; body(); };
+  root.querySelectorAll("[data-by]").forEach((b) => (b.onclick = () => { state.by = b.dataset.by; render(); }));
+  root.querySelectorAll("[data-dense]").forEach((b) => (b.onclick = () => { state.dense = b.dataset.dense === "true"; render(); }));
+}
+function list() { return D.map((r, i) => [r, i]).filter(([r]) => match(r)); }
+
+function render() {
+  $("#why").innerHTML = WHY[state.v];
+  const view = $("#view");
+  view.className = state.dense && state.v === "A" ? "compact" : "";
+  if (state.v === "A") view.innerHTML = toolbar() + `<div id="body"></div>`;
+  else view.innerHTML = toolbar() + `<div class="split"><div class="list" id="body"></div><div class="pane pv" id="pane"></div></div><p class="hint" style="margin-top:10px">键盘：<kbd>↑</kbd> <kbd>↓</kbd> 换一例 · <kbd>Enter</kbd> 读全文</p>`;
+  wire(view); body();
+}
+function body() {
+  const L = list(), el = $("#body");
+  $("#count").textContent = `${L.length} / ${D.length} 例`;
+  if (!L.length) { el.innerHTML = `<div class="empty">没有符合条件的命例</div>`; if (state.v === "B") $("#pane").innerHTML = ""; return; }
+  if (state.v === "B") {
+    if (!L.some(([, i]) => i === state.sel)) state.sel = L[0][1];
+    el.innerHTML = L.map(([r, i]) => `<button class="row${i === state.sel ? " sel" : ""}" data-i="${i}" style="--c:${col(r.phase)}">
+      <span class="mini luck">${curve(r)}</span>
+      <strong>${esc(r.who)}<small>${esc(r.height)}</small></strong><span class="o">${esc(r.pt)}</span></button>`).join("");
+    el.querySelectorAll(".row").forEach((b) => (b.onclick = () => pick(+b.dataset.i)));
+    pane();
+    return;
+  }
+  let groups = [];
+  if (state.by === "tier") groups = TIERS.map((t) => ({ name: t, items: L.filter(([r]) => r.tier === t) })).filter((g) => g.items.length);
+  else L.forEach(([r, i]) => { const g = groups[groups.length - 1]; if (g && g.name === r.chap) g.items.push([r, i]); else groups.push({ name: r.chap, sub: `第 ${r.f.slice(0, 2)} 篇`, items: [[r, i]] }); });
+  el.innerHTML = `<div class="grid">` + groups.map((g) => `<div class="gh"><b>${g.name}</b><span>${g.sub ? g.sub + " · " : ""}${g.items.length} 例</span></div>` + g.items.map(([r, i]) => card(r, i)).join("")).join("") + `</div>`;
+  el.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => { if (e.target.closest("[data-stop]")) return; open(+c.dataset.i); }));
+}
+function pane() {
+  const p = $("#pane"); if (!p) return;
+  p.innerHTML = preview(D[state.sel], state.sel, true); p.scrollTop = 0;
+  p.querySelectorAll("[data-go]").forEach((b) => (b.onclick = () => step(+b.dataset.go)));
+}
+function pick(i) {
+  state.sel = i;
+  document.querySelectorAll(".row").forEach((r) => r.classList.toggle("sel", +r.dataset.i === i));
+  const cur = $(".row.sel"); if (cur) cur.scrollIntoView({ block: "nearest" });
+  pane();
+}
+function step(k) { const L = list().map(([, i]) => i); const at = L.indexOf(state.sel); const n = L[Math.min(L.length - 1, Math.max(0, at + k))]; if (n != null) pick(n); }
+function open(i) {
+  $("#dpv").innerHTML = preview(D[i], i, false); $("#drawer").scrollTop = 0;
+  document.body.classList.add("open"); $("#dx").focus();
+}
+function close() { document.body.classList.remove("open"); }
+$("#scrim").onclick = close; $("#dx").onclick = close;
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") close();
+  if (state.v === "B" && !/INPUT|SELECT/.test(document.activeElement.tagName)) {
+    if (e.key === "ArrowDown") { e.preventDefault(); step(1); }
+    if (e.key === "ArrowUp") { e.preventDefault(); step(-1); }
+    if (e.key === "Enter") window.open(SITE + D[state.sel].f + "/", "_blank", "noopener");
+  }
+});
+document.querySelectorAll("#tabs button").forEach((b) => (b.onclick = () => {
+  state.v = b.dataset.v;
+  document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b));
+  close(); render(); window.scrollTo(0, 0);
+}));
+if (location.hash.length === 2 && "AB".includes(location.hash[1])) { state.v = location.hash[1]; document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x.dataset.v === state.v)); }
+if (location.hash.includes("dense")) state.dense = true;
+if (location.hash.includes("tier")) state.by = "tier";
+render();
+</script>
