@@ -1352,5 +1352,1315 @@
   "pending": "只由两造对照归纳，未给一般判据",
   "used_by": [],
   "kinds": []
+ },
+ {
+  "case": "DTS·09·07",
+  "key": "r1",
+  "statement": "当令的财星生杀，杀得助而更强",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "财助杀到何种程度为害，未给量度",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·07",
+  "key": "r2",
+  "statement": "木生于秋月为休囚，不因天干比肩多而改变",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·07",
+  "key": "r3",
+  "statement": "日主唯一的禄根被冲，即作根拔论",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "冲去与冲而不去的条件书中未说明",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·07",
+  "key": "r4",
+  "statement": "干多不如支重：天干比肩再多，地支之根被拔仍不作旺论",
+  "explicit": true,
+  "quote": "干多不如支重",
+  "formalizable": "partial",
+  "pending": "“支重”的量化标准未给",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·07",
+  "key": "r5",
+  "statement": "地支藏杀，逢大运透出其本气天干（元神）时，杀发动为凶",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "只见此例，是否须兼日主根被冲未说明",
+  "used_by": [
+   "A11"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·08",
+  "key": "r1",
+  "statement": "衰者冲旺者，旺者不去，反被激发而更烈",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "衰、旺的判定标准未给",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·08",
+  "key": "r2",
+  "statement": "满局火土比劫而无金，行金运泄土引通则发",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“满局”的门槛与金须干支俱到否未说明",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·08",
+  "key": "r3",
+  "statement": "大运天干之水不通根，不能济火，逢支成火局反致凶",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "通根怎么算（年支子水为何不计）未说明",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·09",
+  "key": "r1",
+  "statement": "满局土旺比劫，地支见金则土气有泄，谓天干之气下降",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "金须在何位、有无受克才算能泄，未说明",
+  "used_by": [
+   "A2"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·09",
+  "key": "r2",
+  "statement": "局中有金，则水得金生而有源",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "申子隔着午，是否须相邻未说明",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·09",
+  "key": "r3",
+  "statement": "流年支与运支、局支凑成三合局，合出喜神之气，当年应吉",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“暗会”须几字到齐、谁算在内未说明",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·09",
+  "key": "r4",
+  "statement": "原局天干比肩成群，大运天干透财，为群比争财，不吉",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "“群比”的数量门槛未给",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·10",
+  "key": "r1",
+  "statement": "天干克地支，若地支当令而天干坐绝，则无力克",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "有印比帮扶时是否仍无力，界限未说明",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·10",
+  "key": "r2",
+  "statement": "日主克得动财才可用财，克不动则财不可用",
+  "explicit": true,
+  "quote": "如果能剋、可用財矣",
+  "formalizable": "partial",
+  "pending": "“能克”的力量标准未给",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·10",
+  "key": "r3",
+  "statement": "日主无根，行印运得生扶，可保衣食",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "只看运干还是干支并看未说明",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·10",
+  "key": "r4",
+  "statement": "日主无根，大运生起克身之火（官杀）则凶",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "亥水如何“生火”原批未明言",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·11",
+  "key": "r1",
+  "statement": "金克木，若木为月令旺神而金坐绝无根，则金难克木",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“临绝”之外有无土生的界限未说明",
+  "used_by": [
+   "A6"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·11",
+  "key": "r2",
+  "statement": "强众而敌寡，势在去其寡：一方成势、对方微弱时，以去掉弱方为喜",
+  "explicit": true,
+  "quote": "强衆而敵寡",
+  "formalizable": "partial",
+  "pending": "“众”“寡”的力量门槛未量化",
+  "used_by": [
+   "A9",
+   "A13"
+  ],
+  "kinds": [
+   "luck",
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·11",
+  "key": "r3",
+  "statement": "既以去寡为喜，凡生助寡者之运（生它、使它得地）皆凶",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "得地到何程度致死、何程度只破耗未说明",
+  "used_by": [
+   "A10",
+   "A14"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·12",
+  "key": "r1",
+  "statement": "地支会成木方而旺神不在月令，月令辰土归垣仍作土论，能载金",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "由与前造对照得出，书中未给判别式",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·12",
+  "key": "r2",
+  "statement": "七杀得当令之财承载生扶，则有力克身，可取为用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“得载”是否要求杀坐财支未说明",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·12",
+  "key": "r3",
+  "statement": "所用之神在大运地支得禄旺，则发贵",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·12",
+  "key": "r4",
+  "statement": "以杀为用者，行食伤制杀之运则败",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·13",
+  "key": "r1",
+  "statement": "辰为湿土，居月令能泄火、蓄水、生金，使看似无根的金水可用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "辰与燥土之别此处未展开，须对照他例",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·13",
+  "key": "r2",
+  "statement": "以金水为用者，行东方木运则金绝、火得生、水被泄，为忌",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·13",
+  "key": "r3",
+  "statement": "原局阳暖而用金水，行阴寒湿运使金水通根则发",
+  "explicit": true,
+  "quote": "陽暖逢寒、配合之美也",
+  "formalizable": "partial",
+  "pending": "“阳暖”“阴寒”的盘面判据未给",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·13",
+  "key": "r4",
+  "statement": "运支与局支半合拱出所用之神的局，为加吉",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "缺中神时“拱”与半合是否同论未说明",
+  "used_by": [
+   "A11"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·14",
+  "key": "r1",
+  "statement": "身旺见财，月令是财之库且当令，则财有归宿，为喜",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“归库”与入墓之别未说明",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·14",
+  "key": "r2",
+  "statement": "原局木火旺而喜金土，运走西北土金则发，走东南木火则败",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A5",
+   "A6"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·14",
+  "key": "r3",
+  "statement": "大运支与局中多支会合成比劫之局，夺财而凶",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "寅午缺戌仍称“会”，成局条件未说明",
+  "used_by": [
+   "A10"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·15",
+  "key": "r1",
+  "statement": "木生冬月、地支阴寒，宜向阳，以丙火为用，喜行东南阳暖之运",
+  "explicit": true,
+  "quote": "寒木更宜向陽",
+  "formalizable": "partial",
+  "pending": "“阴寒”须几支才算，未给门槛",
+  "used_by": [
+   "A3",
+   "A12"
+  ],
+  "kinds": [
+   "luck",
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·15",
+  "key": "r2",
+  "statement": "克用神者为病；病神与用神远隔而贴近日主生身，则害轻而反有用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“远隔”“紧贴”的距离标准未量化",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·15",
+  "key": "r3",
+  "statement": "土透干居于水火之间，能止水护火",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "土须在哪一位、须有根否未说明",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·15",
+  "key": "r4",
+  "statement": "食伤之支紧贴七杀之支，则制杀有力",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A10"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·16",
+  "key": "r1",
+  "statement": "丑为湿土，能泄火而不能止水",
+  "explicit": true,
+  "quote": "丑乃溼土、能洩火不能止水",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·16",
+  "key": "r2",
+  "statement": "用神与克它的病神相近而无隔则受克重；制病之神不居其间则不能为力",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“相近”“一隔”是否按相邻干位判定未明",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·16",
+  "key": "r3",
+  "statement": "用神无生扶，逢大运克神透干得地，用神被克尽则亡",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“克尽”的判据（克神数量、有无救应）未给",
+  "used_by": [
+   "A14"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·16",
+  "key": "r4",
+  "statement": "乙木处虚湿之地，纵坐午火亦忧",
+  "explicit": true,
+  "quote": "虛溼之地、騎馬亦憂",
+  "formalizable": "partial",
+  "pending": "“虚湿”的盘面判据未给",
+  "used_by": [
+   "A11"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·17",
+  "key": "r1",
+  "statement": "日主坐印、生于季春木有余气，年柱干支再见印，则印太过",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "印“有余”与“太过”的量化界限未给",
+  "used_by": [
+   "A3",
+   "A5"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·17",
+  "key": "r2",
+  "statement": "印太过为病，取财冲克印星为用，谓之乘印就财",
+  "explicit": true,
+  "quote": "此謂乘印就財也",
+  "formalizable": "partial",
+  "pending": "何时取财破印、何时仍用印，条件未展开",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·17",
+  "key": "r3",
+  "statement": "用神在支而同柱天干是克它的比肩（盖头），用神被压而无力",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A10"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·17",
+  "key": "r4",
+  "statement": "大运天干克去盖头之神、地支助用神冲去病神，则发",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "须干支同时到位还是其一即可，原批未说",
+  "used_by": [
+   "A12"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·18",
+  "key": "r1",
+  "statement": "七杀生印（杀印相生）则杀不足畏",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "杀须贴印、印须有根否未说明",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·18",
+  "key": "r2",
+  "statement": "印星之根被财星两面相冲，则根拔",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "一冲与两冲、拔与不拔的界限未给",
+  "used_by": [
+   "A6"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·18",
+  "key": "r3",
+  "statement": "财冲印根时，杀泄财生印而通关，杀即印之元神，不可伤",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "通关是否要求财、杀、印位置相连未说明",
+  "used_by": [
+   "A7",
+   "A14"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·18",
+  "key": "r4",
+  "statement": "财为病时，行比劫运劫去财星则吉",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·18",
+  "key": "r5",
+  "statement": "独杀用印者最忌制杀；大运合去或克去其杀皆凶",
+  "explicit": true,
+  "quote": "凡獨殺用印者、最忌制殺也",
+  "formalizable": "partial",
+  "pending": "“独杀用印”的判定及合去是否等同制杀未明",
+  "used_by": [
+   "A10",
+   "A12"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·19",
+  "key": "r1",
+  "statement": "火炎土燥之局，金虽为印亦脆，不能生水",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "火土旺到什么程度金才算脆、不能生水，未给界限",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·19",
+  "key": "r2",
+  "statement": "地支成方旺极、天干日主衰极而印不能生时，日主与坐下藏干相合而从",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "地旺极、天衰极无量化标准；带印仍从的条件未说明",
+  "used_by": [
+   "A6"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·19",
+  "key": "r3",
+  "statement": "合从之后，生助逆势之印的运有刑耗，克尽逆势之印的运发财",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "仅见于本例两组大运，未给一般表述",
+  "used_by": [
+   "A7",
+   "A8"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·20",
+  "key": "r1",
+  "statement": "湿土能晦火，使本已虚浮的天干之火更弱",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "哪些土算湿土、晦火的位置条件未说明",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·20",
+  "key": "r2",
+  "statement": "地支官星成方乘旺、天干无印、比劫被泄不足帮身时，日主天地合而从官",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“未足帮身”的力量界限未给出",
+  "used_by": [
+   "A12"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·20",
+  "key": "r3",
+  "statement": "从官之局，行生身克官之运破败，行克尽比劫、助起财官之运获利",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "由本例三步运归纳，原批未作一般表述",
+  "used_by": [
+   "A13",
+   "A14"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·20",
+  "key": "r4",
+  "statement": "从官而带财者，比劫出现是夺财，不可当作帮身",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "只就本例说“比劫夺财”，适用范围未交代",
+  "used_by": [
+   "A17"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·21",
+  "key": "r1",
+  "statement": "官杀并见当权时，火紧贴克制其中之官，即为去官",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“紧制”的位置条件与制得住的力量条件未说明",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·21",
+  "key": "r2",
+  "statement": "杀旁有印，印化杀之气转而生身，为留杀而杀印相生",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "化与不化的条件（相邻、半合）原批未交代",
+  "used_by": [
+   "A4"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·21",
+  "key": "r3",
+  "statement": "日主凋弱而官杀金旺，取印星为用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "只见本例一句，未说明何时取印而不取食伤制杀",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·22",
+  "key": "r1",
+  "statement": "制是克而去之；合则有合去的，也有合而不去的",
+  "explicit": true,
+  "quote": "夫制者剋而去之、合者有去有不去也",
+  "formalizable": "partial",
+  "pending": "合而去与不去的判别条件原批未给出",
+  "used_by": [],
+  "kinds": []
+ },
+ {
+  "case": "DTS·09·22",
+  "key": "r2",
+  "statement": "财与官相合而化成杀的五行时，不算合去官，反成助杀党杀",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "化与不化取决于什么（月令、邻位）未说明",
+  "used_by": [
+   "A5",
+   "A6"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·22",
+  "key": "r3",
+  "statement": "以印化杀之局，行印星生旺之运可得小成",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "为何须再逢木年才有望，条件未展开",
+  "used_by": [
+   "A10",
+   "A11"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·22",
+  "key": "r4",
+  "statement": "所赖之印被大运地支合去则凶",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "此处径断合去，与“合有去有不去”如何协调未说明",
+  "used_by": [
+   "A12"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·22",
+  "key": "r5",
+  "statement": "大运禄支被原局杀支冲破，有碍寿元",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "前造同行甲寅运而吉，两者的区分条件原批未说",
+  "used_by": [
+   "A13"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·23",
+  "key": "r1",
+  "statement": "日主坐长生又逢禄旺、根多身强，足以任用官星",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "多少根才算“足以”，未给标准",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·23",
+  "key": "r2",
+  "statement": "伤官贴克官星时，伤官坐支与财支拱合成财，伤官之气即泄于财",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "拱合是否须化、缺一支时力量如何，未说明",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·23",
+  "key": "r3",
+  "statement": "官星坐于财位，得财生而根固",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·25",
+  "key": "r1",
+  "statement": "官星坐于克己之地而又无财（土）生之，不可为用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“无土”是否计藏干，原批未说明",
+  "used_by": [
+   "A6"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·25",
+  "key": "r2",
+  "statement": "欲用之神的旺支被他支冲去，则不可为用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "冲去与冲而不去的判别（月令、合局）未交代",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·25",
+  "key": "r3",
+  "statement": "身旺而官、伤皆不可用者，再行水木（印比）之运败到极处",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "仅本例一见，未成一般表述",
+  "used_by": [
+   "A11"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·26",
+  "key": "r1",
+  "statement": "财星虽通根得禄，若天干被比肩夺、根支被邻支克破，不作财旺论",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "夺去、克破的位置与力量条件未说明",
+  "used_by": [
+   "A4",
+   "A5"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·26",
+  "key": "r2",
+  "statement": "食神被邻支克、又被本柱天干盖头，就不能引化比劫生财",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "盖头加邻克可查，“无从引化”的程度未量化",
+  "used_by": [
+   "A6",
+   "A7"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·26",
+  "key": "r3",
+  "statement": "大运地支冲去局中唯一的食神，则财源断而败尽",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "运干为同类五行时何以不救，原批未说",
+  "used_by": [
+   "A10"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·26",
+  "key": "r4",
+  "statement": "干支上下情协与否，决定富贵贫贱之悬殊",
+  "explicit": true,
+  "quote": "則上下之情協與不協、富貴貧賤、遂判天淵",
+  "formalizable": "no",
+  "pending": "“情协”须拆成可判定的干支生克关系",
+  "used_by": [],
+  "kinds": []
+ },
+ {
+  "case": "DTS·09·27",
+  "key": "r1",
+  "statement": "七杀旺而日主有比肩帮、有印（土）生，作身杀两停论",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "两停的力量比较没有量化标准",
+  "used_by": [
+   "A5"
+  ],
+  "kinds": [
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·27",
+  "key": "r2",
+  "statement": "身杀两停者，以有根的食神制杀为用",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "食神之根如何算“固”，见下一造对照，本例未明说",
+  "used_by": [
+   "A6"
+  ],
+  "kinds": [
+   "yongshen"
+  ]
+ },
+ {
+  "case": "DTS·09·27",
+  "key": "r3",
+  "statement": "天干食神制杀、地支印星化杀，一制一化同时成立为有情",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“同志”的位置条件未明说，且原文疑有脱字",
+  "used_by": [
+   "A8"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·27",
+  "key": "r4",
+  "statement": "用食神制杀者，行金水运生助食神则贵显",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "原批只说金水之乡，未分干支与具体大运",
+  "used_by": [
+   "A9"
+  ],
+  "kinds": [
+   "luck"
+  ]
+ },
+ {
+  "case": "DTS·09·28",
+  "key": "r1",
+  "statement": "制杀的食神坐长生之支则制杀有权，坐绝地则敌杀无力",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A5",
+   "A7"
+  ],
+  "kinds": [
+   "mechanism",
+   "strength"
+  ]
+ },
+ {
+  "case": "DTS·09·28",
+  "key": "r2",
+  "statement": "时干为比劫则帮身生食，为枭神则克食；后者是左右不能同志",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“左右”是否专指年时两干、隔位如何计，未说明",
+  "used_by": [
+   "A8",
+   "A9"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·28",
+  "key": "r3",
+  "statement": "日主自坐禄旺，不能弥补食神无根又被枭克之失",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "由“况乎日坐禄旺”仍终身不发归纳，原批未明说",
+  "used_by": [],
+  "kinds": []
+ },
+ {
+  "case": "DTS·09·29",
+  "key": "r1",
+  "statement": "五行从一处起、依次相生流转到归宿处，始终各得其所者，富贵福寿",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "起点与终点如何选定，原批未给规则",
+  "used_by": [
+   "A1"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·29",
+  "key": "r2",
+  "statement": "伤官当令而有印绶贴身制之，不为害",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“制之有情”与一般克制的区别未说明",
+  "used_by": [
+   "A7"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·29",
+  "key": "r3",
+  "statement": "财星在支而本柱天干为食神，是财得食神覆护",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [],
+  "kinds": []
+ },
+ {
+  "case": "DTS·09·30",
+  "key": "r1",
+  "statement": "四柱自年至时五行依次相生、干支同流而无争妒者，富贵福寿",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "顺生可判定；“无争妒”是否排除合、害未说明",
+  "used_by": [
+   "A1"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·30",
+  "key": "r2",
+  "statement": "财星不透而藏于库支，称财星归库，不妨其富",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "归库之财何时引出、凭什么断富，原批未说",
+  "used_by": [],
+  "kinds": []
+ },
+ {
+  "case": "DTS·09·30",
+  "key": "r3",
+  "statement": "食神得上一柱之生而发露，为吐秀逢生",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "partial",
+  "pending": "“逢生”指日柱水生还是亥卯之合，原批未指明",
+  "used_by": [
+   "A6"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·31",
+  "key": "r1",
+  "statement": "干、支各自顺生且起于同一源头、终于同一处（始其所始，终其所终）者贵寿",
+  "explicit": true,
+  "quote": "正所謂始其所始、終其所終也",
+  "formalizable": "partial",
+  "pending": "起点何以取年支、终点何以取时干，未给一般规则",
+  "used_by": [],
+  "kinds": []
+ },
+ {
+  "case": "DTS·09·31",
+  "key": "r2",
+  "statement": "各柱地支生本柱天干（由支生干），为上下贯通",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [
+   "A3"
+  ],
+  "kinds": [
+   "mechanism"
+  ]
+ },
+ {
+  "case": "DTS·09·31",
+  "key": "r3",
+  "statement": "四干自年至时依次相生，四支自年至时依次相生",
+  "explicit": false,
+  "quote": "",
+  "formalizable": "yes",
+  "pending": "",
+  "used_by": [],
+  "kinds": []
  }
 ]

@@ -1,0 +1,1767 @@
+[
+ {
+  "name": "Alan Turing",
+  "name_zh": "艾伦·图灵",
+  "desc": "English mathematician and computer scientist; Turing machine, Enigma codebreaking, foundations of computer science and AI.",
+  "birth": {
+   "date_gregorian": "1912-06-23",
+   "date_as_stated": "23 June 1912",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "02:15",
+   "time_source": "Astro-Databank: \"born 23 June 1912 at 02:15, London\"; data source listed as \"From memory\".",
+   "time_reliability": "Astro-Databank Rodden rating A (from memory - not a birth certificate).",
+   "place": "Maida Vale, London, UK",
+   "lat": 51.53,
+   "lon": -0.19,
+   "time_precision": "minute-as-reported"
+  },
+  "death": "1954-06-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Turing",
+   "https://www.astro.com/astro-databank/Turing,_Alan_Mathison",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page. Time zone in force: GMT."
+ },
+ {
+  "name": "Nikola Tesla",
+  "name_zh": "尼古拉·特斯拉",
+  "desc": "Serbian-American inventor and electrical engineer; AC induction motor, polyphase AC power systems.",
+  "birth": {
+   "date_gregorian": "1856-07-10",
+   "date_as_stated": "10 July 1856",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "00:00",
+   "time_source": "Biographical tradition (John J. O'Neill, \"Prodigal Genius\", 1944): born \"at the stroke of midnight\" between 9 and 10 July 1856, during a lightning storm. An astro.com essay uses 00:01 LMT.",
+   "time_reliability": "Biography / family tradition only - no birth record with a time is cited (baptismal record gives only the date). Astro-Databank Rodden rating for the entry could not be retrieved. Treat as approximate; a midnight birth also makes the calendar day itself (9 vs 10 July) sensitive to the exact minute.",
+   "place": "Smiljan, Croatia (then Austrian Empire, Military Frontier)",
+   "lat": 44.57,
+   "lon": 15.31,
+   "date_old_style": "28 June 1856 (Julian; the Serbian Orthodox church calendar - Astro-Databank files the chart as \"28 June 1856 Jul.Cal. (10 July 1856 greg.)\")",
+   "time_precision": "approx"
+  },
+  "death": "1943-01-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikola_Tesla",
+   "https://www.astro.com/astrology/in_mdbtesla_e.htm",
+   "https://www.pbs.org/newshour/science/5-things-you-didnt-know-about-nikola-tesla",
+   "https://teslauniverse.com/nikola-tesla/timeline"
+  ],
+  "verified": true,
+  "notes": "English Wikipedia gives only the Gregorian date. Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Carl Linnaeus",
+  "name_zh": "卡尔·林奈",
+  "desc": "Swedish botanist and physician; founder of binomial nomenclature and modern taxonomy.",
+  "birth": {
+   "date_gregorian": "1707-05-23",
+   "date_as_stated": "23 May 1707",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "00:30",
+   "time_source": "Linnaeus's own diary/autobiography as quoted by Astro-Databank (via Martin Harvey, Nativitas vol. 1): \"Born on May 12/22 or 13/23 between 12 and 1 in the night.\" ADB adopts 00:30 local apparent time = 00:26 LMT.",
+   "time_reliability": "Astro-Databank Rodden rating A (as reported by search retrieval); autobiographical statement giving a one-hour window, not a minute.",
+   "place": "Råshult, Stenbrohult parish, Småland, Sweden",
+   "lat": 56.62,
+   "lon": 14.2,
+   "date_old_style": "13 May 1707 (Swedish calendar, in force 1700-1712) = 12 May 1707 (Julian)",
+   "time_range": [
+    "00:00",
+    "01:00"
+   ],
+   "time_precision": "range-midpoint"
+  },
+  "death": "1778-01-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+   "https://www.astro.com/astro-databank/Linnaeus,_Carolus"
+  ],
+  "verified": true,
+  "notes": "Wikipedia footnote (Blunt 2004, p. 12): born 13 May (Swedish calendar) or 23 May (Gregorian); 12 May Julian. Sweden was on its own \"Swedish calendar\" (Julian + 1 day) in 1707. Death date 10 January 1778 is Gregorian (Sweden converted in 1753). Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Isaac Newton",
+  "name_zh": "艾萨克·牛顿",
+  "desc": "English mathematician and physicist; laws of motion, universal gravitation, calculus, optics.",
+  "birth": {
+   "date_gregorian": "1643-01-04",
+   "date_as_stated": "25 December 1642 (Old Style)",
+   "calendar_of_stated": "Julian",
+   "lunar": "",
+   "time_local": "01:30",
+   "time_source": "Biographers: F. Manuel, \"A Portrait of Isaac Newton\" (1968): \"born an hour or two after midnight\"; Ebertin \"between 1:00 and 2:00 AM\"; Michael White \"sometime soon after 2am\". Astro-Databank prints 01:38 (a rectification from the approximate data).",
+   "time_reliability": "Astro-Databank Rodden rating C (caution: approximate/rectified; no primary record of the hour). The 01:30 value here is only the midpoint of the biographical window.",
+   "place": "Woolsthorpe Manor, Woolsthorpe-by-Colsterworth, Lincolnshire, England, UK",
+   "lat": 52.81,
+   "lon": -0.63,
+   "date_old_style": "25 December 1642 (Julian, Christmas Day)",
+   "time_range": [
+    "01:00",
+    "02:00"
+   ],
+   "time_precision": "range-midpoint"
+  },
+  "death": "1727-03-31",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isaac_Newton",
+   "https://www.astro.com/astro-databank/Newton,_Isaac"
+  ],
+  "verified": true,
+  "notes": "England used the Julian calendar until 1752; Gregorian dates were 10 days ahead at his birth. Death: 20 March 1726/27 Old Style = 31 March 1727 New Style (given here in New Style). Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Gottfried Wilhelm Leibniz",
+  "name_zh": "戈特弗里德·威廉·莱布尼茨",
+  "desc": "German polymath; co-inventor of calculus, binary arithmetic, philosopher (monads).",
+  "birth": {
+   "date_gregorian": "1646-07-01",
+   "date_as_stated": "1 July [O.S. 21 June] 1646",
+   "calendar_of_stated": "Gregorian (New Style) with Old Style given",
+   "lunar": "",
+   "time_local": "18:15",
+   "time_source": "Family chronicle kept by his father Friedrich Leibniz, quoted in H. Hecht, \"Der junge Leibniz\" (Springer/Teubner): \"21. Junii am Sontag 1646 Ist mein Sohn Gottfried Wilhelm post sextam vespertinam 1/4 uff 7 uhr zur welt gebohren im Wassermann\".",
+   "time_reliability": "Contemporary family record (strong for the period). Reading ambiguity: \"post sextam vespertinam\" (after six in the evening) + \"1/4 uff 7 uhr\" = a quarter toward seven, i.e. 18:15 in the Saxon way of counting quarters; many English-language biographies render it \"a quarter to seven\" (18:45).",
+   "place": "Leipzig, Saxony, Germany",
+   "lat": 51.34,
+   "lon": 12.375,
+   "date_old_style": "21 June 1646 (Julian, a Sunday) - the calendar actually in force in Protestant Leipzig",
+   "time_range": [
+    "18:15",
+    "18:45"
+   ],
+   "time_precision": "approx"
+  },
+  "death": "1716-11-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+   "https://link.springer.com/chapter/10.1007/978-3-663-05995-0_2"
+  ],
+  "verified": true,
+  "notes": "Wikipedia: \"born on 1 July [OS: 21 June] 1646, in Leipzig\". Death 14 November 1716 is Gregorian (Hanover adopted it in 1700). Astro-Databank entry not retrieved."
+ },
+ {
+  "name": "Leonhard Euler",
+  "name_zh": "莱昂哈德·欧拉",
+  "desc": "Swiss mathematician and physicist; analysis, number theory, graph theory, mechanics; e, Euler's formula.",
+  "birth": {
+   "date_gregorian": "1707-04-15",
+   "date_as_stated": "15 April 1707",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Basel, Switzerland",
+   "lat": 47.56,
+   "lon": 7.59
+  },
+  "death": "1783-09-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leonhard_Euler"
+  ],
+  "verified": true,
+  "notes": "Basel had adopted the Gregorian calendar in 1701, so 15 April 1707 is a Gregorian date (the adoption year is general knowledge, not from the fetched page). Death in St Petersburg: 18 September 1783 New Style = 7 September Old Style (Wikipedia). Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Carl Friedrich Gauss",
+  "name_zh": "卡尔·弗里德里希·高斯",
+  "desc": "German mathematician; number theory, least squares, non-Euclidean geometry, magnetism.",
+  "birth": {
+   "date_gregorian": "1777-04-30",
+   "date_as_stated": "30 April 1777",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: \"Birth time unknown\" (the time shown there, 08:18:45 LMT, is a rectification by Starkman, not a record).",
+   "time_reliability": "Astro-Databank Rodden rating X (date without time).",
+   "place": "Braunschweig (Brunswick), Germany",
+   "lat": 52.27,
+   "lon": 10.52
+  },
+  "death": "1855-02-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+   "https://www.astro.com/astro-databank/Gauss,_Carl_Friedrich"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Charles Darwin",
+  "name_zh": "查尔斯·达尔文",
+  "desc": "English naturalist; theory of evolution by natural selection (\"On the Origin of Species\").",
+  "birth": {
+   "date_gregorian": "1809-02-12",
+   "date_as_stated": "12 February 1809",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "The Mount, Shrewsbury, Shropshire, England, UK",
+   "lat": 52.71,
+   "lon": -2.75
+  },
+  "death": "1882-04-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_Darwin"
+  ],
+  "verified": true,
+  "notes": "A 03:00 time circulates on astrology sites (AstroSage, source given only as \"Internet\") - unsourced, not used. Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Albert Einstein",
+  "name_zh": "阿尔伯特·爱因斯坦",
+  "desc": "German-born theoretical physicist; special and general relativity, photoelectric effect (Nobel 1921).",
+  "birth": {
+   "date_gregorian": "1879-03-14",
+   "date_as_stated": "14 March 1879",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "11:30",
+   "time_source": "Birth certificate (Einstein Archive): time given in German as \"vormittags um elf einhalb Uhr\" (before noon at half past eleven). Astro-Databank: 11:30 AM, Ulm, LMT; note \"Birth certificate in hand from Einstein Archive\" (update 28 Aug 2013).",
+   "time_reliability": "Astro-Databank Rodden rating AA (BC/BR in hand). Local mean time of Ulm (10E00) applies - German standard time was not introduced until 1893.",
+   "place": "Ulm, Württemberg, Germany",
+   "lat": 48.4,
+   "lon": 9.99,
+   "time_precision": "minute-as-recorded"
+  },
+  "death": "1955-04-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Einstein",
+   "https://www.astro.com/astro-databank/Einstein,_Albert"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Marie Curie",
+  "name_zh": "玛丽·居里",
+  "desc": "Polish-French physicist and chemist; radioactivity, discovery of polonium and radium; two Nobel Prizes.",
+  "birth": {
+   "date_gregorian": "1867-11-07",
+   "date_as_stated": "7 November 1867",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "12:00",
+   "time_source": "Secondary astrology databases only: Astrotheme lists the time with reliability \"AA - birth certificate or birth record\"; PanchangBodh states that the Warsaw parish register gives \"twelve noon\". A competing 11:53 (AstroSage, \"765 Notable Horoscopes\") has no stated basis.",
+   "time_reliability": "UNCONFIRMED: reported as coming from the parish birth record, but neither the record nor the Astro-Databank entry could be inspected. Use with caution.",
+   "place": "Warsaw, Poland (then Congress Poland, Russian Empire)",
+   "lat": 52.25,
+   "lon": 21.01,
+   "date_old_style": "26 October 1867 (Julian equivalent, computed; Congress Poland civil records were dual-dated)",
+   "time_precision": "approx"
+  },
+  "death": "1934-07-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marie_Curie",
+   "https://www.astrotheme.com/astrology/Marie_Curie",
+   "https://panchangbodh.com/marie-curie-kundali"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'. The secondary sites were read through search-engine retrieval, not fetched directly."
+ },
+ {
+  "name": "John von Neumann",
+  "name_zh": "约翰·冯·诺依曼",
+  "desc": "Hungarian-American mathematician; game theory, quantum mechanics foundations, stored-program computer architecture.",
+  "birth": {
+   "date_gregorian": "1903-12-28",
+   "date_as_stated": "December 28, 1903",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: \"Birth time unknown\" (17:29 CET shown there is Starkman's rectification).",
+   "time_reliability": "Astro-Databank Rodden rating X (date without time).",
+   "place": "Budapest, Hungary",
+   "lat": 47.5,
+   "lon": 19.04
+  },
+  "death": "1957-02-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_von_Neumann",
+   "https://www.astro.com/astro-databank/Von_Neumann,_John"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Claude Shannon",
+  "name_zh": "克劳德·香农",
+  "desc": "American mathematician and engineer; founder of information theory.",
+  "birth": {
+   "date_gregorian": "1916-04-30",
+   "date_as_stated": "April 30, 1916",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: \"Birth time unknown\"; documented source for the date only (rectified 18:57:48 CST by Starkman is not a record).",
+   "time_reliability": "Astro-Databank Rodden rating AX (documented date, untimed).",
+   "place": "Petoskey, Michigan, USA",
+   "lat": 45.37,
+   "lon": -84.96
+  },
+  "death": "2001-02-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Claude_Shannon",
+   "https://www.astro.com/astro-databank/Shannon,_Claude"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Kurt Gödel",
+  "name_zh": "库尔特·哥德尔",
+  "desc": "Austrian-American logician; incompleteness theorems.",
+  "birth": {
+   "date_gregorian": "1906-04-28",
+   "date_as_stated": "April 28, 1906",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Brno (Brünn), Czech Republic (then Austria-Hungary)",
+   "lat": 49.2,
+   "lon": 16.61
+  },
+  "death": "1978-01-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Srinivasa Ramanujan",
+  "name_zh": "斯里尼瓦瑟·拉马努金",
+  "desc": "Indian mathematician; number theory, infinite series, partitions, mock theta functions.",
+  "birth": {
+   "date_gregorian": "1887-12-22",
+   "date_as_stated": "22 December 1887",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "18:00",
+   "time_source": "Astro-Databank: 6:00 PM, Erode; source notes cite K. Srinivasa Rao's essay on Ramanujan (Springer volume, 2015); collector Scholfield.",
+   "time_reliability": "Astro-Databank Rodden rating B (biography). ADB sets the zone as Madras mean time; local mean time of Erode (77E44) is the safer assumption for 1887.",
+   "place": "Erode, Tamil Nadu, India (then Madras Presidency)",
+   "lat": 11.34,
+   "lon": 77.72,
+   "time_precision": "approx"
+  },
+  "death": "1920-04-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+   "https://www.astro.com/astro-databank/Ramanujan,_Srinivasa"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Richard Feynman",
+  "name_zh": "理查德·费曼",
+  "desc": "American theoretical physicist; quantum electrodynamics, Feynman diagrams (Nobel 1965).",
+  "birth": {
+   "date_gregorian": "1918-05-11",
+   "date_as_stated": "May 11, 1918",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Queens, New York City, USA",
+   "lat": 40.61,
+   "lon": -73.75
+  },
+  "death": "1988-02-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Richard_Feynman"
+  ],
+  "verified": true,
+  "notes": "Wikipedia text: \"born on May 11, 1918, in Queens, New York City\"; coordinates are for Far Rockaway, Queens, where he grew up (exact birthplace within New York City not pinned down; the longitude error is negligible). Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Charles Babbage",
+  "name_zh": "查尔斯·巴贝奇",
+  "desc": "English mathematician and inventor; Difference Engine and Analytical Engine, \"father of the computer\".",
+  "birth": {
+   "date_gregorian": "1791-12-26",
+   "date_as_stated": "26 December 1791",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Walworth (probably 44 Crosby Row, Walworth Road), London, UK",
+   "lat": 51.49,
+   "lon": -0.09
+  },
+  "death": "1871-10-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_Babbage"
+  ],
+  "verified": true,
+  "notes": "Birth year once disputed: The Times obituary gave 26 December 1792; a nephew corrected it to 1791, and the St Mary's Newington parish register shows baptism on 6 January 1792, supporting 1791. Birthplace also disputed (ODNB: most likely 44 Crosby Row, Walworth Road). Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Ada Lovelace",
+  "name_zh": "阿达·洛芙莱斯",
+  "desc": "English mathematician; wrote the first published algorithm for Babbage's Analytical Engine.",
+  "birth": {
+   "date_gregorian": "1815-12-10",
+   "date_as_stated": "10 December 1815",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "13 Piccadilly Terrace, London, UK",
+   "lat": 51.505,
+   "lon": -0.15
+  },
+  "death": "1852-11-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ada_Lovelace",
+   "https://mathshistory.st-andrews.ac.uk/DNB/Lovelace.html"
+  ],
+  "verified": true,
+  "notes": "ODNB (via MacTutor mirror): born 10 December 1815 at 13 Piccadilly Terrace, London. Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "George Boole",
+  "name_zh": "乔治·布尔",
+  "desc": "English mathematician and logician; Boolean algebra.",
+  "birth": {
+   "date_gregorian": "1815-11-02",
+   "date_as_stated": "2 November 1815",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Lincoln, Lincolnshire, England, UK",
+   "lat": 53.23,
+   "lon": -0.54
+  },
+  "death": "1864-12-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Boole"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "James Clerk Maxwell",
+  "name_zh": "詹姆斯·克拉克·麦克斯韦",
+  "desc": "Scottish physicist; classical electromagnetic theory (Maxwell's equations), kinetic theory of gases.",
+  "birth": {
+   "date_gregorian": "1831-06-13",
+   "date_as_stated": "13 June 1831",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "14 India Street, Edinburgh, Scotland, UK",
+   "lat": 55.955,
+   "lon": -3.2
+  },
+  "death": "1879-11-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/James_Clerk_Maxwell"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Michael Faraday",
+  "name_zh": "迈克尔·法拉第",
+  "desc": "English physicist and chemist; electromagnetic induction, electrolysis.",
+  "birth": {
+   "date_gregorian": "1791-09-22",
+   "date_as_stated": "22 September 1791",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: date from the family bible entry (reproduced in \"The Correspondence of Michael Faraday\", vol. 1, IET 1991, p. xxviii); \"No time of birth was recorded\". (05:00 LMT by Penfield is speculative; 04:37:48 by Starkman is a rectification.)",
+   "time_reliability": "Astro-Databank Rodden rating X (date without time).",
+   "place": "Newington Butts, Surrey (now London Borough of Southwark), UK",
+   "lat": 51.49,
+   "lon": -0.1
+  },
+  "death": "1867-08-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Faraday",
+   "https://www.astro.com/astro-databank/Faraday,_Michael"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Thomas Edison",
+  "name_zh": "托马斯·爱迪生",
+  "desc": "American inventor and businessman; phonograph, practical incandescent lamp, electric power distribution.",
+  "birth": {
+   "date_gregorian": "1847-02-11",
+   "date_as_stated": "February 11, 1847",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Published times conflict (e.g. 02:00, 20:45 on astrology sites); Astrotheme, crediting Lois Rodden, marks the data DD (conflicting/unverified).",
+   "time_reliability": "Rodden rating DD (\"dirty data\") as relayed by Astrotheme - no usable documented time.",
+   "place": "Milan, Ohio, USA",
+   "lat": 41.29,
+   "lon": -82.6
+  },
+  "death": "1931-10-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Edison",
+   "https://www.astrotheme.com/astrology/Thomas_Edison"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Louis Pasteur",
+  "name_zh": "路易·巴斯德",
+  "desc": "French chemist and microbiologist; germ theory, pasteurisation, rabies and anthrax vaccines.",
+  "birth": {
+   "date_gregorian": "1822-12-27",
+   "date_as_stated": "27 December 1822",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "02:00",
+   "time_source": "French Wikipedia, citing the civil birth record held by the Jura departmental archives (archives39.fr): \"Louis Pasteur est né à deux heures du matin le 27 décembre 1822 dans la maison familiale de Dole\".",
+   "time_reliability": "Civil birth registration (acte de naissance) as cited by fr.wikipedia - equivalent to Rodden AA; hour stated by the declarant, rounded to the hour. Local mean time of Dole.",
+   "place": "Dole, Jura, France",
+   "lat": 47.09,
+   "lon": 5.49,
+   "time_precision": "hour-as-recorded"
+  },
+  "death": "1895-09-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louis_Pasteur",
+   "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry not retrieved (the fr.wikipedia citation of the archive record is used instead)."
+ },
+ {
+  "name": "Gregor Mendel",
+  "name_zh": "格雷戈尔·孟德尔",
+  "desc": "Augustinian friar and scientist in Brno; founder of genetics (laws of inheritance from pea experiments).",
+  "birth": {
+   "date_gregorian": "1822-07-20",
+   "date_as_stated": "20 July 1822",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Hynčice (Heinzendorf bei Odrau), Czech Republic (then Austrian Silesia)",
+   "lat": 49.62,
+   "lon": 17.84
+  },
+  "death": "1884-01-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  ],
+  "verified": true,
+  "notes": "DISPUTED DAY: 20 July is the birthday accepted by Wikipedia and the Mendel Museum; 22 July, often quoted, is the date of baptism. Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Johannes Kepler",
+  "name_zh": "约翰内斯·开普勒",
+  "desc": "German astronomer and mathematician; laws of planetary motion.",
+  "birth": {
+   "date_gregorian": "1572-01-06",
+   "date_as_stated": "27 December 1571",
+   "calendar_of_stated": "Julian",
+   "lunar": "",
+   "time_local": "14:30",
+   "time_source": "Kepler's own horoscope notes: born 27 December 1571 at half past two in the afternoon (\"fuit hora 2 1/2\"), apparent solar time; Astrodienst Astrowiki/Astro-Databank convert this to 14:37 LMT and cite his autobiographical record. (Astro-Databank also files a variant \"Kepler's own chart 13:00 LAT\" - he cast trial charts for 1:00 and 1:30 pm.)",
+   "time_reliability": "Self-recorded (family information reported by the subject, c. Rodden A/B). Apparent solar time; about +7 min to get local mean time. Astro-Databank rating not retrieved.",
+   "place": "Weil der Stadt, Baden-Württemberg, Germany",
+   "lat": 48.75,
+   "lon": 8.87,
+   "date_julian": "1571-12-27",
+   "time_precision": "half-hour-as-recorded"
+  },
+  "death": "1630-11-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johannes_Kepler",
+   "https://www.astro.com/astrowiki/en/Johannes_Kepler",
+   "https://www.goodreads.com/author_blog_posts/25190607-rectifying-kepler-s-birth-chart"
+  ],
+  "verified": true,
+  "notes": "Pre-Gregorian date: 27 December 1571 Julian = 6 January 1572 proleptic Gregorian (Astro-Databank chart title gives the same equivalence). Wikipedia notes he was born prematurely. Death date 15 November 1630 is Gregorian."
+ },
+ {
+  "name": "Galileo Galilei",
+  "name_zh": "伽利略·伽利莱",
+  "desc": "Italian astronomer and physicist; telescopic astronomy, kinematics, champion of heliocentrism.",
+  "birth": {
+   "date_gregorian": "1564-02-25",
+   "date_as_stated": "15 February 1564",
+   "calendar_of_stated": "Julian",
+   "lunar": "",
+   "time_local": "15:30",
+   "time_source": "Astrological tradition going back to nativity charts Galileo drew for himself: Astrodienst's German Astrowiki gives 15 Feb 1564 (Julian) 15:31 LMT, Pisa; an Astrodienst article gives 15:41 LMT.",
+   "time_reliability": "Weak-to-moderate: Astrodienst article labels it Rodden rating A, but the Astro-Databank chart page is filed under 16 February 1564 Julian (26 Feb Gregorian), so day and minute both vary between entries. Not a baptismal/civil record.",
+   "place": "Pisa, Tuscany, Italy",
+   "lat": 43.72,
+   "lon": 10.4,
+   "date_julian": "1564-02-15",
+   "time_range": [
+    "15:30",
+    "15:41"
+   ],
+   "time_precision": "approx"
+  },
+  "death": "1642-01-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Galileo_Galilei",
+   "https://www.astro.com/astrowiki/de/Galileo_Galilei"
+  ],
+  "verified": true,
+  "notes": "Pre-Gregorian date: 15 February 1564 Julian = 25 February 1564 proleptic Gregorian (computed). Some sources (incl. one Astro-Databank chart) give 16 February. In Florentine style (year beginning 25 March) the year was written 1563. Death 8 January 1642 is Gregorian."
+ },
+ {
+  "name": "Nicolaus Copernicus",
+  "name_zh": "尼古拉·哥白尼",
+  "desc": "Polish astronomer; heliocentric model (\"De revolutionibus\").",
+  "birth": {
+   "date_gregorian": "1473-02-28",
+   "date_as_stated": "19 February 1473",
+   "calendar_of_stated": "Julian",
+   "lunar": "",
+   "time_local": "16:48",
+   "time_source": "16th-century nativity charts: Junctinus (and the mid-16th-century horoscopes analysed by Borski & Kolkov, \"Was Copernicus an Astrologer?\", Studia Historiae Scientiarum 2024) give 4:48 PM; Astrodienst Astrowiki/Astro-Databank use 5 PM apparent time = 17:13 LMT; Garcaeus gives yet another date and time.",
+   "time_reliability": "Horoscope tradition, not a birth record; Borski & Kolkov call 4:48 PM \"excessively exact\" and probably the product of rectification or number symbolism. Astro-Databank rating not retrieved.",
+   "place": "Toruń (Thorn), Poland (then Royal Prussia)",
+   "lat": 53.01,
+   "lon": 18.61,
+   "date_julian": "1473-02-19",
+   "time_range": [
+    "16:48",
+    "17:13"
+   ],
+   "time_precision": "approx"
+  },
+  "death": "1543-05-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+   "https://www.astro.com/astrowiki/en/Nicolaus_Copernicus",
+   "https://doaj.org/article/a609408e613b46849cc44bdf09a00faf"
+  ],
+  "verified": true,
+  "notes": "Pre-Gregorian date: 19 February 1473 Julian = 28 February 1473 proleptic Gregorian (Astro-Databank chart title gives the same). The day and year themselves come from the same horoscope tradition. Death 24 May 1543 is Julian."
+ },
+ {
+  "name": "Blaise Pascal",
+  "name_zh": "布莱兹·帕斯卡",
+  "desc": "French mathematician, physicist and religious philosopher; probability theory, Pascal's triangle, hydrostatics.",
+  "birth": {
+   "date_gregorian": "1623-06-19",
+   "date_as_stated": "19 June 1623",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: no birth time known (older file 05:15 LMT unsourced; André Barbault confirmed in 2001 that no time is known; other values are rectifications).",
+   "time_reliability": "Astro-Databank Rodden rating X (date without time).",
+   "place": "Clermont-Ferrand, France",
+   "lat": 45.78,
+   "lon": 3.08
+  },
+  "death": "1662-08-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blaise_Pascal",
+   "https://www.astro.com/astro-databank/Pascal,_Blaise"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "René Descartes",
+  "name_zh": "勒内·笛卡尔",
+  "desc": "French philosopher and mathematician; analytic geometry, \"cogito ergo sum\".",
+  "birth": {
+   "date_gregorian": "1596-03-31",
+   "date_as_stated": "31 March 1596",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "La Haye en Touraine (now Descartes, Indre-et-Loire), France",
+   "lat": 46.97,
+   "lon": 0.7
+  },
+  "death": "1650-02-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+  ],
+  "verified": true,
+  "notes": "France had adopted the Gregorian calendar in 1582, so the date is Gregorian (Astro-Databank also lists \"31 March 1596 (greg.)\"). Death in Stockholm 11 February 1650 Gregorian (1 February in the Julian calendar then used in Sweden). Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Alexander von Humboldt",
+  "name_zh": "亚历山大·冯·洪堡",
+  "desc": "Prussian naturalist, geographer and explorer; founder of biogeography, \"Kosmos\".",
+  "birth": {
+   "date_gregorian": "1769-09-14",
+   "date_as_stated": "14 September 1769",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: time unknown (13:30 LMT by Penfield is speculative; 13:49:35 by Starkman is a rectification).",
+   "time_reliability": "Astro-Databank Rodden rating X (date without time).",
+   "place": "Berlin, Germany (Prussia)",
+   "lat": 52.52,
+   "lon": 13.405
+  },
+  "death": "1859-05-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+   "https://www.astro.com/astro-databank/Von_Humboldt,_Alexander"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Alfred Russel Wallace",
+  "name_zh": "阿尔弗雷德·拉塞尔·华莱士",
+  "desc": "British naturalist and explorer; co-discoverer of natural selection, founder of biogeography (Wallace Line).",
+  "birth": {
+   "date_gregorian": "1823-01-08",
+   "date_as_stated": "8 January 1823",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Llanbadoc, near Usk, Monmouthshire, Wales, UK",
+   "lat": 51.69,
+   "lon": -2.91
+  },
+  "death": "1913-11-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Emmy Noether",
+  "name_zh": "埃米·诺特",
+  "desc": "German mathematician; abstract algebra (rings, ideals) and Noether's theorem linking symmetries and conservation laws.",
+  "birth": {
+   "date_gregorian": "1882-03-23",
+   "date_as_stated": "23 March 1882",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "20:00",
+   "time_source": "Astro-Databank: born 23 March 1882 at 20:00 (8:00 PM), Erlangen, LMT (11E01); data source \"BC/BR in hand\", collector Steinbrecher.",
+   "time_reliability": "Astro-Databank Rodden rating AA (birth record in hand). Local mean time (before German standard time, 1893).",
+   "place": "Erlangen, Bavaria, Germany",
+   "lat": 49.59,
+   "lon": 11.005,
+   "time_precision": "hour-as-recorded"
+  },
+  "death": "1935-04-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emmy_Noether",
+   "https://www.astro.com/astro-databank/Noether,_Emmy"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Norbert Wiener",
+  "name_zh": "诺伯特·维纳",
+  "desc": "American mathematician; founder of cybernetics, Wiener process, harmonic analysis.",
+  "birth": {
+   "date_gregorian": "1894-11-26",
+   "date_as_stated": "November 26, 1894",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Columbia, Missouri, USA",
+   "lat": 38.95,
+   "lon": -92.33
+  },
+  "death": "1964-03-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norbert_Wiener"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Bernhard Riemann",
+  "name_zh": "伯恩哈德·黎曼",
+  "desc": "German mathematician; Riemannian geometry, Riemann zeta function and hypothesis, complex analysis.",
+  "birth": {
+   "date_gregorian": "1826-09-17",
+   "date_as_stated": "17 September 1826",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Breselenz (Jameln), Lower Saxony, Germany (Kingdom of Hanover)",
+   "lat": 53.13,
+   "lon": 11.06
+  },
+  "death": "1866-07-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernhard_Riemann"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Henri Poincaré",
+  "name_zh": "亨利·庞加莱",
+  "desc": "French mathematician and physicist; topology, celestial mechanics (three-body problem), precursor of relativity and chaos theory.",
+  "birth": {
+   "date_gregorian": "1854-04-29",
+   "date_as_stated": "29 April 1854",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "01:00",
+   "time_source": "Astro-Databank: born 29 April 1854 at 01:00 AM, Nancy (48N41, 6E12), LMT; \"Quoted BC/BR\" (French civil birth record), collector Gauquelin.",
+   "time_reliability": "Astro-Databank Rodden rating AA (birth record quoted, Gauquelin collection). Local mean time.",
+   "place": "Nancy, Meurthe-et-Moselle, France",
+   "lat": 48.69,
+   "lon": 6.18,
+   "time_precision": "hour-as-recorded"
+  },
+  "death": "1912-07-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9",
+   "https://www.astro.com/astro-databank/Poincar%C3%A9,_Henri"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Niels Bohr",
+  "name_zh": "尼尔斯·玻尔",
+  "desc": "Danish physicist; Bohr model of the atom, complementarity, Copenhagen interpretation (Nobel 1922).",
+  "birth": {
+   "date_gregorian": "1885-10-07",
+   "date_as_stated": "7 October 1885",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "no reliable time. Astro-Databank prints 13:15 LMT but classifies the data source as \"Conflicting/unverified\".",
+   "time_reliability": "Astro-Databank Rodden rating DD (conflicting/unverified) - time not adopted here.",
+   "place": "Copenhagen, Denmark",
+   "lat": 55.68,
+   "lon": 12.57
+  },
+  "death": "1962-11-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niels_Bohr",
+   "https://www.astro.com/astro-databank/Bohr,_Niels"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Erwin Schrödinger",
+  "name_zh": "埃尔温·薛定谔",
+  "desc": "Austrian physicist; wave mechanics and the Schrödinger equation (Nobel 1933).",
+  "birth": {
+   "date_gregorian": "1887-08-12",
+   "date_as_stated": "12 August 1887",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. The Astro-Databank chart is a \"noon, no houses\" chart, i.e. untimed.",
+   "time_reliability": "Untimed in Astro-Databank (chart title only; full entry not retrieved).",
+   "place": "Vienna (Erdberg), Austria",
+   "lat": 48.2,
+   "lon": 16.39
+  },
+  "death": "1961-01-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Werner Heisenberg",
+  "name_zh": "维尔纳·海森堡",
+  "desc": "German physicist; matrix mechanics, uncertainty principle (Nobel 1932).",
+  "birth": {
+   "date_gregorian": "1901-12-05",
+   "date_as_stated": "5 December 1901",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "16:45",
+   "time_source": "Astro-Databank: born 5 December 1901 at 4:45 PM, Würzburg, MET (CET, standard time); \"BC/BR in hand\"; notes cite David C. Cassidy, \"Beyond Uncertainty\" (2009), who reports the exact time from the birth certificate.",
+   "time_reliability": "Astro-Databank Rodden rating AA (birth certificate). Central European Time (UT+1), not local mean time.",
+   "place": "Würzburg, Bavaria, Germany",
+   "lat": 49.79,
+   "lon": 9.93,
+   "time_precision": "minute-as-recorded"
+  },
+  "death": "1976-02-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+   "https://www.astro.com/astro-databank/Heisenberg,_Werner"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Paul Dirac",
+  "name_zh": "保罗·狄拉克",
+  "desc": "English theoretical physicist; Dirac equation, prediction of antimatter, quantum electrodynamics (Nobel 1933).",
+  "birth": {
+   "date_gregorian": "1902-08-08",
+   "date_as_stated": "8 August 1902",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "no documented time. Astro-Databank prints 06:48 GMT, but it is \"rectified from approx. time\" by Starkman.",
+   "time_reliability": "Astro-Databank Rodden rating C (rectified/approximate) - time not adopted here.",
+   "place": "Bristol, England, UK",
+   "lat": 51.45,
+   "lon": -2.6
+  },
+  "death": "1984-10-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paul_Dirac",
+   "https://www.astro.com/astro-databank/Dirac,_Paul"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Max Planck",
+  "name_zh": "马克斯·普朗克",
+  "desc": "German theoretical physicist; originator of quantum theory (Planck constant; Nobel 1918).",
+  "birth": {
+   "date_gregorian": "1858-04-23",
+   "date_as_stated": "23 April 1858",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Kiel, Schleswig-Holstein, Germany (then Duchy of Holstein)",
+   "lat": 54.32,
+   "lon": 10.14
+  },
+  "death": "1947-10-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Max_Planck"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Dmitri Mendeleev",
+  "name_zh": "德米特里·门捷列夫",
+  "desc": "Russian chemist; periodic law and the periodic table of the elements.",
+  "birth": {
+   "date_gregorian": "1834-02-08",
+   "date_as_stated": "8 February [O.S. 27 January] 1834",
+   "calendar_of_stated": "Gregorian (New Style) with Old Style given",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown. Astro-Databank: \"birth time unknown\"; the 18:38:08 LMT shown there is Starkman's rectification.",
+   "time_reliability": "Astro-Databank Rodden rating C (rectified; no record).",
+   "place": "Verkhnie Aremzyani, near Tobolsk, Siberia, Russia",
+   "lat": 58.2,
+   "lon": 68.27,
+   "date_old_style": "27 January 1834 (Julian - the calendar in force in Russia)"
+  },
+  "death": "1907-02-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+   "https://www.astro.com/astro-databank/Mendeleev,_Dmitri"
+  ],
+  "verified": true,
+  "notes": "Coordinates are those of Tobolsk; the village of Verkhnie Aremzyani lies a few tens of km away. Death 2 February 1907 New Style = 20 January Old Style. Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Georg Cantor",
+  "name_zh": "格奥尔格·康托尔",
+  "desc": "German mathematician (born in Russia); creator of set theory and transfinite numbers.",
+  "birth": {
+   "date_gregorian": "1845-03-03",
+   "date_as_stated": "3 March [O.S. 19 February] 1845",
+   "calendar_of_stated": "Gregorian (New Style) with Old Style given",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Saint Petersburg, Russia",
+   "lat": 59.94,
+   "lon": 30.31,
+   "date_old_style": "19 February 1845 (Julian - the calendar in force in Russia)"
+  },
+  "death": "1918-01-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georg_Cantor"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "David Hilbert",
+  "name_zh": "大卫·希尔伯特",
+  "desc": "German mathematician; Hilbert spaces, axiomatisation of geometry, the 23 Hilbert problems, formalism.",
+  "birth": {
+   "date_gregorian": "1862-01-23",
+   "date_as_stated": "23 January 1862",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "13:00",
+   "time_source": "Astro-Databank: 23 January 1862 at 1:00 PM; Sy Scholfield cites the birth record quoted in Constance Reid, \"Hilbert\" (Springer, 1996), p. 8.",
+   "time_reliability": "Astro-Databank Rodden rating AA (birth record quoted in biography). Local mean time.",
+   "place": "Königsberg (now Kaliningrad, Russia) or Wehlau (now Znamensk, Kaliningrad Oblast, Russia), then Prussia",
+   "lat": 54.71,
+   "lon": 20.51,
+   "time_precision": "hour-as-recorded"
+  },
+  "death": "1943-02-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Hilbert",
+   "https://www.astro.com/astro-databank/Hilbert,_David"
+  ],
+  "verified": true,
+  "notes": "BIRTHPLACE DISPUTED: Königsberg according to Hilbert's own statement and the parish register, or Wehlau (about 45 km east; ~54.62N, 21.23E), where his father worked at the time; Astro-Databank computes for Wehlau. Coordinates given are Königsberg - the choice shifts local mean time by about 3 minutes. Astro-Databank (ADB) could not be opened directly from this environment (astro.com answers non-browser clients with a JavaScript browser check); ADB details below were read through a search engine's retrieval of the ADB page and should be re-checked on the live page."
+ },
+ {
+  "name": "Grace Hopper",
+  "name_zh": "格蕾丝·霍珀",
+  "desc": "American computer scientist and US Navy rear admiral; first compiler, COBOL.",
+  "birth": {
+   "date_gregorian": "1906-12-09",
+   "date_as_stated": "December 9, 1906",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "New York City (Manhattan), USA",
+   "lat": 40.78,
+   "lon": -73.97
+  },
+  "death": "1992-01-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grace_Hopper"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Edsger Dijkstra",
+  "name_zh": "艾兹赫尔·戴克斯特拉",
+  "desc": "Dutch computer scientist; shortest-path algorithm, structured programming, semaphores (Turing Award 1972).",
+  "birth": {
+   "date_gregorian": "1930-05-11",
+   "date_as_stated": "11 May 1930",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Rotterdam, Netherlands",
+   "lat": 51.92,
+   "lon": 4.48
+  },
+  "death": "2002-08-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edsger_W._Dijkstra"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "John McCarthy",
+  "name_zh": "约翰·麦卡锡",
+  "desc": "American computer scientist; coined \"artificial intelligence\", created Lisp (Turing Award 1971).",
+  "birth": {
+   "date_gregorian": "1927-09-04",
+   "date_as_stated": "September 4, 1927",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Boston, Massachusetts, USA",
+   "lat": 42.36,
+   "lon": -71.06
+  },
+  "death": "2011-10-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Marvin Minsky",
+  "name_zh": "马文·明斯基",
+  "desc": "American cognitive and computer scientist; co-founder of the MIT AI Lab, \"The Society of Mind\" (Turing Award 1969).",
+  "birth": {
+   "date_gregorian": "1927-08-09",
+   "date_as_stated": "August 9, 1927",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "New York City, USA",
+   "lat": 40.75,
+   "lon": -73.98
+  },
+  "death": "2016-01-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marvin_Minsky"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Herbert Simon",
+  "name_zh": "赫伯特·西蒙（司马贺）",
+  "desc": "American political scientist, economist and AI pioneer; bounded rationality (Nobel Economics 1978, Turing Award 1975).",
+  "birth": {
+   "date_gregorian": "1916-06-15",
+   "date_as_stated": "June 15, 1916",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "Milwaukee, Wisconsin, USA",
+   "lat": 43.04,
+   "lon": -87.91
+  },
+  "death": "2001-02-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Herbert_A._Simon"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'."
+ },
+ {
+  "name": "Steve Jobs",
+  "name_zh": "史蒂夫·乔布斯",
+  "desc": "American entrepreneur; co-founder of Apple; Macintosh, iPod, iPhone; Pixar.",
+  "birth": {
+   "date_gregorian": "1955-02-24",
+   "date_as_stated": "February 24, 1955",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "",
+   "time_local": "19:15",
+   "time_source": "California birth certificate: 7:15 PM (PST). Relayed by Astrotheme (\"February 24, 1955, 7:15 PM, San Francisco\"; source: \"Rodden, birth certificate\") and PanchangBodh (Astro-Databank notes record a certificate copy received from Sacramento on 24 January 2006; the earlier ADB entry had used about 6 PM inferred from a 1988 biography).",
+   "time_reliability": "Reported as birth-certificate data (Rodden AA as relayed by Astrotheme); the Astro-Databank page itself and the certificate were not inspected directly. Pacific Standard Time (UT-8).",
+   "place": "San Francisco, California, USA",
+   "lat": 37.77,
+   "lon": -122.42,
+   "time_precision": "minute-as-recorded"
+  },
+  "death": "2011-10-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steve_Jobs",
+   "https://www.astrotheme.com/astrology/Steve_Jobs",
+   "https://panchangbodh.com/steve-jobs-kundali"
+  ],
+  "verified": true,
+  "notes": "Astro-Databank entry could not be retrieved (site not directly reachable; search-engine retrieval did not return the entry), so no documented time was found - not the same as 'ADB has none'. The secondary sites were read through search-engine retrieval, not fetched directly."
+ },
+ {
+  "name": "Li Shizhen",
+  "name_zh": "李时珍",
+  "desc": "Ming-dynasty physician and naturalist; author of the Compendium of Materia Medica (本草纲目).",
+  "birth": {
+   "date_gregorian": "1518-07-13",
+   "date_as_stated": "1518年7月3日 (3 July 1518)",
+   "calendar_of_stated": "Julian (source does not say; pre-1582 Western dates for China are conventionally Julian, and the conversion check agrees)",
+   "lunar": "明正德十三年五月二十六日",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "蕲州 (Qizhou town, Qichun County, Huanggang, Hubei, China)",
+   "lat": 30.06,
+   "lon": 115.33,
+   "date_julian": "1518-07-03"
+  },
+  "death": "1593",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/李时珍",
+   "https://en.wikipedia.org/wiki/Li_Shizhen"
+  ],
+  "verified": true,
+  "notes": "zh.wikipedia: \"生于1518年7月3日（明武宗正德十三年五月二十六日）\". The month and day rest on local/traditional accounts rather than on a contemporary record - standard biographies are firm only on the year 1518. Check: lunar date converts to 1518-07-03 Julian = 1518-07-13 proleptic Gregorian (computed with sxtwl). Death: 万历二十一年 (1593), day unknown."
+ },
+ {
+  "name": "Xu Guangqi",
+  "name_zh": "徐光启",
+  "desc": "Ming scholar-official, agronomist, astronomer and mathematician; translated Euclid with Matteo Ricci; calendar reform (崇祯历书), 农政全书.",
+  "birth": {
+   "date_gregorian": "1562-05-04",
+   "date_as_stated": "1562年4月24日 (April 24, 1562)",
+   "calendar_of_stated": "Julian (source does not say; conversion check shows the stated date is Julian)",
+   "lunar": "明嘉靖四十一年三月二十一日",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "上海县城太卿坊 (old walled city of Shanghai, China)",
+   "lat": 31.22,
+   "lon": 121.49,
+   "date_julian": "1562-04-24"
+  },
+  "death": "1633-11-08",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/徐光启",
+   "https://en.wikipedia.org/wiki/Xu_Guangqi"
+  ],
+  "verified": true,
+  "notes": "zh.wikipedia infobox: 嘉靖四十一年三月二十一日 / 1562年4月24日. Check: converts to 1562-04-24 Julian = 1562-05-04 proleptic Gregorian (computed). The official jinshi register (《万历三十二年甲辰科进士履历便览》) records him as \"壬申三月二十一日生\" (1572) - a lowered \"official age\" (官年); same month and day, different year. Death 崇祯六年十月初七 = 8 November 1633 (Gregorian)."
+ },
+ {
+  "name": "Xu Xiake",
+  "name_zh": "徐霞客（徐弘祖）",
+  "desc": "Ming-dynasty traveller and geographer; author of the Travel Diaries (徐霞客游记).",
+  "birth": {
+   "date_gregorian": "1587-01-05",
+   "date_as_stated": "1587年1月5日 (5 January 1587)",
+   "calendar_of_stated": "Gregorian (post-1582; conversion check confirms)",
+   "lunar": "明万历十四年十一月二十七日",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "南直隶江阴县马镇南旸岐 (Jiangyin, Jiangsu, China)",
+   "lat": 31.84,
+   "lon": 120.45
+  },
+  "death": "1641-03-08",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/徐霞客",
+   "https://en.wikipedia.org/wiki/Xu_Xiake"
+  ],
+  "verified": true,
+  "notes": "zh.wikipedia: 万历十四年丙戌十一月二十七日（1587年1月5日）. Note the lunar year 万历十四年 is mostly 1586, but the 11th month falls in January 1587. Check: converts to 1587-01-05 Gregorian (= 1586-12-26 Julian), computed. Death 崇祯十四年正月二十七日 = 8 March 1641."
+ },
+ {
+  "name": "Song Yingxing",
+  "name_zh": "宋应星",
+  "desc": "Ming-dynasty scientist and encyclopedist; author of 天工开物 (The Exploitation of the Works of Nature).",
+  "birth": {
+   "date_gregorian": null,
+   "date_as_stated": "1587年 (year only)",
+   "calendar_of_stated": "n/a (year only)",
+   "lunar": "明万历十五年 (月日不详)",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "江西南昌府奉新县北乡 (Songbu town, Fengxin County, Jiangxi, China)",
+   "lat": 28.73,
+   "lon": 115.3
+  },
+  "death": "c. 1666",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/宋应星",
+   "https://en.wikipedia.org/wiki/Song_Yingxing"
+  ],
+  "verified": true,
+  "notes": "BIRTH DATE UNKNOWN beyond the year: zh/en Wikipedia give only 1587 (万历十五年). Death about 1666 (zh.wikipedia \"约1666年\"); some scholarship places it c. 1661. No month, day or hour recorded."
+ },
+ {
+  "name": "Wang Yangming",
+  "name_zh": "王阳明（王守仁）",
+  "desc": "Ming-dynasty Neo-Confucian philosopher, statesman and general; School of Mind (心学), \"unity of knowledge and action\".",
+  "birth": {
+   "date_gregorian": "1472-11-09",
+   "date_as_stated": "1472年10月31日 (31 October 1472)",
+   "calendar_of_stated": "Julian (source does not say; conversion check shows the stated date is Julian)",
+   "lunar": "明成化八年壬辰九月三十日",
+   "time_local": null,
+   "time_source": "时辰 not explicitly recorded. 《年谱》: \"成化八年壬辰九月三十日丁亥先生生…生之夕，祖母岑梦神人衣绯玉自云中鼓吹送儿来，惊寤，已闻啼声\" - i.e. born in the evening/night (\"生之夕\").",
+   "time_reliability": "Chronological biography (年谱) gives only \"evening/night\". The 亥时 (21:00-23:00) found in popular 八字 listings is an inference, not a recorded hour.",
+   "place": "浙江绍兴府余姚县瑞云楼 (Yuyao, Zhejiang, China)",
+   "lat": 30.05,
+   "lon": 121.15,
+   "date_julian": "1472-10-31"
+  },
+  "death": "1529-01-09",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/王陽明",
+   "https://en.wikipedia.org/wiki/Wang_Yangming",
+   "https://zh.wikisource.org/wiki/陽明先生集要_(四部叢刊本)/年譜"
+  ],
+  "verified": true,
+  "notes": "DISCREPANCY: English Wikipedia gives 26 October 1472; zh.wikipedia and the 年谱 give 成化八年九月三十日 = 31 October 1472 (Julian), which the calendar conversion confirms (1472-10-31 Julian = 1472-11-09 proleptic Gregorian). Britannica also uses 31 October. The 年谱 labels the day 丁亥, but the computed day-pillar of 九月三十日 is 癸亥 - a known inconsistency in the 年谱 text. Death 嘉靖七年十一月二十九日 = 9 January 1529 (Julian)."
+ },
+ {
+  "name": "Zhu Xi",
+  "name_zh": "朱熹",
+  "desc": "Southern Song Neo-Confucian philosopher; synthesiser of 理学 (Cheng-Zhu school), commentator of the Four Books.",
+  "birth": {
+   "date_gregorian": "1130-10-25",
+   "date_as_stated": "1130年10月18日 (October 18, 1130)",
+   "calendar_of_stated": "Julian (source does not say; conversion check shows the stated date is Julian)",
+   "lunar": "宋建炎四年庚戌九月十五日午时",
+   "time_local": "12:00",
+   "time_source": "午时 (11:00-13:00). Letter of his father Zhu Song preserved in 《晦庵先生朱文公文集·续集》卷八 \"韦斋与祝公书跋\": \"小五娘九月十五日午时免娠生男子\"; repeated in later biographies (\"以建炎四年九月十五日午时生朱子于溪南寓舍\").",
+   "time_reliability": "Father's own letter written at the time - the strongest kind of traditional record; resolution is one double-hour (时辰). 12:00 is only the midpoint.",
+   "place": "南剑州尤溪县郑氏草堂 (Youxi County, Sanming, Fujian, China)",
+   "lat": 26.17,
+   "lon": 118.19,
+   "date_julian": "1130-10-18",
+   "time_range": [
+    "11:00",
+    "13:00"
+   ],
+   "time_precision": "shichen-midpoint"
+  },
+  "death": "1200-04-23",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/朱熹",
+   "https://en.wikipedia.org/wiki/Zhu_Xi",
+   "https://zh.wikisource.org/wiki/晦庵先生朱文公文集_(四部叢刊本)/續集卷第八",
+   "https://zh.wikisource.org/wiki/史傳三編_(四庫全書本)/卷06"
+  ],
+  "verified": true,
+  "notes": "Check: 建炎四年九月十五日 converts to 1130-10-18 Julian = 1130-10-25 proleptic Gregorian, day-pillar 甲寅 (computed). Death 庆元六年三月初九 = 23 April 1200 (Julian)."
+ },
+ {
+  "name": "Su Shi",
+  "name_zh": "苏轼（苏东坡）",
+  "desc": "Northern Song writer, poet, calligrapher, painter and statesman; one of the Eight Masters of Tang and Song prose.",
+  "birth": {
+   "date_gregorian": "1037-01-14",
+   "date_as_stated": "1037年1月8日 (8 January 1037)",
+   "calendar_of_stated": "Julian (source does not say; conversion check shows the stated date is Julian)",
+   "lunar": "宋景祐三年丙子十二月十九日乙卯时",
+   "time_local": "06:00",
+   "time_source": "卯时 (05:00-07:00). 王宗稷《东坡先生年谱》: \"仁宗皇帝景祐三年丙子，先生生于是年十二月十九日乙卯时\"; zh.wikipedia: \"景祐三年（1036年）十二月十九日（1037年1月8日）乙卯时，苏轼生于眉州眉山\".",
+   "time_reliability": "Southern Song chronological biography (compiled decades after his death) - traditional record, resolution one double-hour. 乙卯 is the hour-pillar (the day is 癸亥). 06:00 is only the midpoint.",
+   "place": "眉州眉山 (Meishan, Sichuan, China)",
+   "lat": 30.05,
+   "lon": 103.83,
+   "date_julian": "1037-01-08",
+   "time_range": [
+    "05:00",
+    "07:00"
+   ],
+   "time_precision": "shichen-midpoint"
+  },
+  "death": "1101-08-24",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/苏轼",
+   "https://en.wikipedia.org/wiki/Su_Shi",
+   "https://zh.wikisource.org/wiki/東坡先生年譜"
+  ],
+  "verified": true,
+  "notes": "YEAR TRAP: the lunar year 景祐三年 is 1036, but the 12th month falls in January 1037. Su Shi himself gives his birthday as the 19th of the 12th month. Check: converts to 1037-01-08 Julian = 1037-01-14 proleptic Gregorian, day-pillar 癸亥 (computed). Death 建中靖国元年七月丁亥 = 24 August 1101 (Julian)."
+ },
+ {
+  "name": "Shen Kuo",
+  "name_zh": "沈括",
+  "desc": "Northern Song polymath scientist and statesman; author of 梦溪笔谈 (Dream Pool Essays); magnetic declination, astronomy, geology.",
+  "birth": {
+   "date_gregorian": null,
+   "date_as_stated": "1031 or 1032 (year only, disputed)",
+   "calendar_of_stated": "n/a (year only)",
+   "lunar": "宋天圣九年 (1031) 或 明道元年 (1032)，月日不详",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "杭州钱塘 (Hangzhou, Zhejiang, China) - registered native place; actual birthplace uncertain",
+   "lat": 30.25,
+   "lon": 120.17
+  },
+  "death": "1095 or 1096",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/沈括",
+   "https://en.wikipedia.org/wiki/Shen_Kuo",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Shen_Kua/"
+  ],
+  "verified": true,
+  "notes": "BIRTH DATE UNKNOWN / DISPUTED. All datings derive from the Song History statement that he died aged 65 after eight years at Runzhou. zh.wikipedia lists four reconstructions: 1029-1093, 1030-1094, 1031-1095 (胡道静; followed by en.wikipedia and MacTutor) and 1032-1096 (张荫麟, later 徐规; adopted by zh.wikipedia). No month, day or hour is recorded. His family was from Qiantang (Hangzhou) and he was registered at Wu county (Suzhou); the place of birth is not certain because his father held posts around the country."
+ },
+ {
+  "name": "Guo Shoujing",
+  "name_zh": "郭守敬",
+  "desc": "Yuan-dynasty astronomer, mathematician and hydraulic engineer; 授时历 (Shoushi calendar), astronomical instruments.",
+  "birth": {
+   "date_gregorian": null,
+   "date_as_stated": "1231年 (year only)",
+   "calendar_of_stated": "n/a (year only)",
+   "lunar": "元太宗三年 (1231)，月日不详",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "邢州邢台 (Xingtai, Hebei, China)",
+   "lat": 37.07,
+   "lon": 114.5
+  },
+  "death": "1316",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/郭守敬",
+   "https://en.wikipedia.org/wiki/Guo_Shoujing",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Guo_Shoujing/"
+  ],
+  "verified": true,
+  "notes": "BIRTH DATE UNKNOWN beyond the year 1231 (元太宗三年). Death 1316 (en.wikipedia infobox also mentions 1314). No month, day or hour recorded."
+ },
+ {
+  "name": "Zu Chongzhi",
+  "name_zh": "祖冲之",
+  "desc": "Liu Song / Southern Qi mathematician and astronomer; pi between 3.1415926 and 3.1415927 (355/113), 大明历.",
+  "birth": {
+   "date_gregorian": null,
+   "date_as_stated": "429年 (year only)",
+   "calendar_of_stated": "n/a (year only)",
+   "lunar": "宋元嘉六年 (429)，月日不详",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "建康 (Nanjing, Jiangsu, China) per en.wikipedia; ancestral home 范阳郡遒县 (Laishui, Hebei)",
+   "lat": 32.06,
+   "lon": 118.79
+  },
+  "death": "500",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/祖冲之",
+   "https://en.wikipedia.org/wiki/Zu_Chongzhi",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/"
+  ],
+  "verified": true,
+  "notes": "BIRTH DATE UNKNOWN beyond the year. The year 429 is inferred from 《南齐书》: \"永元二年，冲之卒，年七十二\" (died 500 aged 72 by East Asian reckoning). MacTutor gives death as 501. Birthplace: en.wikipedia says born in Jiankang (Nanjing); Chinese sources usually give only the ancestral home 范阳遒县."
+ },
+ {
+  "name": "Zhang Heng",
+  "name_zh": "张衡",
+  "desc": "Eastern Han polymath; astronomer, mathematician, inventor of the seismoscope and water-powered armillary sphere; poet.",
+  "birth": {
+   "date_gregorian": null,
+   "date_as_stated": "78年 (AD 78, year only)",
+   "calendar_of_stated": "n/a (year only)",
+   "lunar": "东汉章帝建初三年戊寅 (78)，月日不详",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "南阳郡西鄂县 (Shiqiao town, north of Nanyang, Henan, China)",
+   "lat": 33.17,
+   "lon": 112.62
+  },
+  "death": "139",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/张衡",
+   "https://en.wikipedia.org/wiki/Zhang_Heng",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Zhang_Heng/"
+  ],
+  "verified": true,
+  "notes": "BIRTH DATE UNKNOWN beyond the year: 建初三年 (AD 78) to 永和四年 (AD 139). No month, day or hour recorded. Coordinates are approximate for the Xi'e site/Zhang Heng tomb area (from memory, not fetched)."
+ },
+ {
+  "name": "Zeng Guofan",
+  "name_zh": "曾国藩",
+  "desc": "Late Qing statesman, general and Confucian scholar; founder of the Xiang Army, suppressed the Taiping Rebellion, Self-Strengthening Movement.",
+  "birth": {
+   "date_gregorian": "1811-11-26",
+   "date_as_stated": "1811年11月26日 (26 November 1811)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "清嘉庆十六年辛未十月十一日亥时",
+   "time_local": "22:00",
+   "time_source": "亥时 (21:00-23:00). 《曾文正公年谱》: \"公生十月十一日亥时，时竟希公在堂，寿几七十矣。是夜梦有巨蟒盘旋空中…\".",
+   "time_reliability": "Official chronological biography compiled by his disciples (黎庶昌 et al.) from family information - reliable traditional record; resolution one double-hour. 22:00 is only the midpoint.",
+   "place": "湖南长沙府湘乡县白杨坪 (now Heye town, Shuangfeng County, Loudi, Hunan, China)",
+   "lat": 27.3,
+   "lon": 112.4,
+   "time_range": [
+    "21:00",
+    "23:00"
+   ],
+   "time_precision": "shichen-midpoint"
+  },
+  "death": "1872-03-12",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/曾国藩",
+   "https://en.wikipedia.org/wiki/Zeng_Guofan",
+   "https://zh.wikisource.org/wiki/曾文正公年譜"
+  ],
+  "verified": true,
+  "notes": "Check: 嘉庆十六年十月十一日 converts to 1811-11-26 Gregorian, day-pillar 丙辰 (computed). Death 同治十一年二月初四 = 12 March 1872. Coordinates approximate for Heye town (from memory, not fetched)."
+ },
+ {
+  "name": "Mei Wending",
+  "name_zh": "梅文鼎",
+  "desc": "Early Qing mathematician and astronomer; synthesised Chinese and Western mathematics and calendrical science.",
+  "birth": {
+   "date_gregorian": null,
+   "date_as_stated": "1633年 (year only)",
+   "calendar_of_stated": "n/a (year only)",
+   "lunar": "明崇祯六年 (1633)，月日未能核实",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "宁国府宣城县 (Xuancheng, Anhui, China)",
+   "lat": 30.94,
+   "lon": 118.76
+  },
+  "death": "1721",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/梅文鼎",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Mei_Wending/",
+   "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=0033892"
+  ],
+  "verified": true,
+  "notes": "Only the year could be verified: 崇祯六年 (1633) - 康熙六十年 (1721) (zh.wikipedia, MacTutor, CBDB citing 《清代人物生卒年表》). A full date of 崇祯六年二月初七 (16 March 1633) is quoted in some Chinese reference works, but I could not confirm it in any page I was able to open - treat it as unverified (recalled from memory). No hour recorded."
+ },
+ {
+  "name": "Hua Luogeng",
+  "name_zh": "华罗庚",
+  "desc": "Chinese mathematician; analytic number theory (Waring's problem), several complex variables; founder of modern Chinese mathematics research.",
+  "birth": {
+   "date_gregorian": "1910-11-12",
+   "date_as_stated": "1910年11月12日 (12 November 1910)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "庚戌年十月十一 (computed from the Gregorian date, not source-stated)",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "江苏金坛 (Jintan, Changzhou, Jiangsu, China)",
+   "lat": 31.72,
+   "lon": 119.53
+  },
+  "death": "1985-06-12",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/华罗庚",
+   "https://en.wikipedia.org/wiki/Hua_Luogeng",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Hua/"
+  ],
+  "verified": true,
+  "notes": ""
+ },
+ {
+  "name": "Qian Xuesen",
+  "name_zh": "钱学森",
+  "desc": "Chinese aerospace engineer and cyberneticist; co-founder of JPL, father of the Chinese missile and space programme; engineering cybernetics.",
+  "birth": {
+   "date_gregorian": "1911-12-11",
+   "date_as_stated": "1911年12月11日 (December 11, 1911)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "辛亥年十月廿一 (computed from the Gregorian date, not source-stated)",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "上海 (Shanghai, China; ancestral home Hangzhou)",
+   "lat": 31.23,
+   "lon": 121.47
+  },
+  "death": "2009-10-31",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/钱学森",
+   "https://en.wikipedia.org/wiki/Qian_Xuesen",
+   "https://www.gov.cn/gjjg/2008-12/25/content_1187389.htm"
+  ],
+  "verified": true,
+  "notes": "DOCUMENT DISCREPANCY: Chinese official sources give 11 December 1911; zh.wikipedia notes that US government papers issued to him give 1 September 1909 (War Department identification) or 2 September 1909 (green card, USAF Scientific Advisory Board card). 11 December 1911 is the accepted date."
+ },
+ {
+  "name": "Shiing-Shen Chern",
+  "name_zh": "陈省身",
+  "desc": "Chinese-American mathematician; father of modern differential geometry (Chern classes, Chern-Weil theory).",
+  "birth": {
+   "date_gregorian": "1911-10-28",
+   "date_as_stated": "1911年10月28日 (zh.wikipedia, Nankai, Tsinghua) / 26 October 1911 (en.wikipedia, Royal Society memoir, MacTutor)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "辛亥年九月初七 (computed for 28 October; 26 October would be 九月初五)",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "浙江嘉兴秀水县 (Jiaxing, Zhejiang, China)",
+   "lat": 30.75,
+   "lon": 120.76
+  },
+  "death": "2004-12-03",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/陈省身",
+   "https://en.wikipedia.org/wiki/Shiing-Shen_Chern",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Chern/",
+   "https://chern-memorial.nankai.edu.cn/",
+   "https://doi.org/10.1098/rsbm.2014.0018"
+  ],
+  "verified": true,
+  "notes": "DISPUTED DAY: Chinese sources (zh.wikipedia, the Nankai Chern memorial site, Tsinghua) give 28 October 1911; Western sources (en.wikipedia citing Hitchin's Royal Society biographical memoir \"Shiing-Shen Chern 26 October 1911 - 3 December 2004\", and MacTutor) give 26 October 1911. 28 October is used here as date_gregorian because it is the date used by his own institute; neither could be traced to a primary record."
+ },
+ {
+  "name": "Chien-Shiung Wu",
+  "name_zh": "吴健雄",
+  "desc": "Chinese-American experimental physicist; Wu experiment demonstrating parity violation in beta decay; Manhattan Project.",
+  "birth": {
+   "date_gregorian": "1912-05-31",
+   "date_as_stated": "1912年5月31日 (May 31, 1912)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "壬子年四月十五 (computed from the Gregorian date, not source-stated)",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "江苏太仓浏河镇 (Liuhe, Taicang, Jiangsu, China)",
+   "lat": 31.51,
+   "lon": 121.27
+  },
+  "death": "1997-02-16",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/吴健雄",
+   "https://en.wikipedia.org/wiki/Chien-Shiung_Wu"
+  ],
+  "verified": true,
+  "notes": ""
+ },
+ {
+  "name": "Chen Jingrun",
+  "name_zh": "陈景润",
+  "desc": "Chinese mathematician; Chen's theorem (\"1+2\") towards the Goldbach conjecture.",
+  "birth": {
+   "date_gregorian": "1933-05-22",
+   "date_as_stated": "1933年5月22日 (22 May 1933)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "癸酉年四月廿八 (computed from the Gregorian date, not source-stated)",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "福建闽侯县城门镇胪雷村 (Lulei village, now Cangshan District, Fuzhou, Fujian, China)",
+   "lat": 26.0,
+   "lon": 119.36
+  },
+  "death": "1996-03-19",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/陈景润",
+   "https://en.wikipedia.org/wiki/Chen_Jingrun",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Chen_Jingrun/"
+  ],
+  "verified": true,
+  "notes": ""
+ },
+ {
+  "name": "Lu Xun",
+  "name_zh": "鲁迅（周树人）",
+  "desc": "Chinese writer and essayist; leading figure of modern Chinese literature (A Madman's Diary, The True Story of Ah Q).",
+  "birth": {
+   "date_gregorian": "1881-09-25",
+   "date_as_stated": "1881年9月25日 (25 September 1881)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "清光绪七年辛巳八月初三日",
+   "time_local": null,
+   "time_source": "time unknown",
+   "time_reliability": null,
+   "place": "浙江绍兴府会稽县东昌坊口 (Shaoxing, Zhejiang, China)",
+   "lat": 30.0,
+   "lon": 120.58
+  },
+  "death": "1936-10-19",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/鲁迅",
+   "https://en.wikipedia.org/wiki/Lu_Xun"
+  ],
+  "verified": true,
+  "notes": "zh.wikipedia: 光绪七年八月初三（1881年9月25日）; conversion check agrees (day-pillar 壬戌, computed). No birth hour found in the pages consulted."
+ },
+ {
+  "name": "Hu Shih",
+  "name_zh": "胡适",
+  "desc": "Chinese philosopher, essayist and diplomat; leader of the New Culture Movement and the vernacular-language reform.",
+  "birth": {
+   "date_gregorian": "1891-12-17",
+   "date_as_stated": "1891年12月17日 (17 December 1891)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "清光绪十七年辛卯十一月十七日 (computed from the Gregorian date; matches the traditionally cited lunar birthday)",
+   "time_local": "14:00",
+   "time_source": "未时 (13:00-15:00). zh.wikipedia: \"1891年12月17日未时，胡适生于江苏省松江府川沙厅\" - stated without a citation.",
+   "time_reliability": "WEAK: uncited statement in zh.wikipedia; no primary source (diary, 年谱) was verified. 14:00 is only the midpoint of the double-hour.",
+   "place": "江苏松江府川沙厅 (Chuansha, now Pudong, Shanghai, China; ancestral home Jixi, Anhui)",
+   "lat": 31.19,
+   "lon": 121.69,
+   "time_range": [
+    "13:00",
+    "15:00"
+   ],
+   "time_precision": "shichen-midpoint"
+  },
+  "death": "1962-02-24",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/胡適",
+   "https://en.wikipedia.org/wiki/Hu_Shih"
+  ],
+  "verified": true,
+  "notes": "Birthplace: zh.wikipedia says Chuansha; en.wikipedia says simply Shanghai (other accounts place the birth at 大东门外 in Shanghai itself) - a difference of about 0.2 degrees of longitude, under 1 minute of local mean time."
+ },
+ {
+  "name": "Ren Tieqiao",
+  "name_zh": "任铁樵",
+  "desc": "Qing-dynasty 八字 (Four Pillars) theorist; author of the commentary 《滴天髓阐微》 on the classic 滴天髓.",
+  "birth": {
+   "date_gregorian": "1773-06-07",
+   "date_as_stated": "乾隆三十八年四月十八日 (lunar; = 7 June 1773 by computation)",
+   "calendar_of_stated": "Chinese lunar (Western equivalent computed, Gregorian)",
+   "lunar": "清乾隆三十八年癸巳四月十八日辰时",
+   "time_local": "08:00",
+   "time_source": "辰时 (07:00-09:00). 《滴天髓阐微》 gives the chart 癸巳 戊午 丙午 壬辰 with the remark \"此铁樵自造（乾隆三十八年四月十八日辰时）\"; elsewhere: \"余造年月日皆同，换一壬辰时\".",
+   "time_reliability": "Author's own statement of his chart (pillars) in his book - strong for the pillars; the parenthetical calendar date appears to be an editorial gloss in the transmitted text (袁树珊-era editions) but agrees with the pillars: the computed day-pillar of 乾隆三十八年四月十八日 is 丙午 and the date falls after 芒种 (午 month). 08:00 is only the midpoint.",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "time_range": [
+    "07:00",
+    "09:00"
+   ],
+   "time_precision": "shichen-midpoint"
+  },
+  "death": null,
+  "sources": [
+   "https://zh.wikisource.org/wiki/滴天髓闡微"
+  ],
+  "verified": true,
+  "notes": "No Wikipedia article (zh or en) exists; almost nothing is documented about his life beyond the autobiographical remarks in the book. Birthplace and death date are not documented in any source I could open (he is usually described as a Zhejiang man who was still writing in the Daoguang era, 1840s - that description is from memory and unverified). Gregorian equivalent 1773-06-07 computed with sxtwl."
+ },
+ {
+  "name": "Wei Qianli",
+  "name_zh": "韦千里",
+  "desc": "Twentieth-century Chinese 八字 fortune-telling author (千里命稿, 八字提要, 韦氏命学讲义); worked in Shanghai and later Hong Kong.",
+  "birth": {
+   "date_gregorian": "1911-03-31",
+   "date_as_stated": "1911年3月31日 (31 March 1911)",
+   "calendar_of_stated": "Gregorian",
+   "lunar": "辛亥年三月初二 (computed) ; 八字 辛亥 辛卯 庚子 庚辰",
+   "time_local": "08:00",
+   "time_source": "辰时 (07:00-09:00). Popular biographical articles: \"生于1911年三月三十一日辰时\"; his self-analysed chart in 《千里命稿》 is quoted as 辛亥 辛卯 庚子 庚辰.",
+   "time_reliability": "WEAK-TO-MODERATE: self-published chart as relayed by popular web articles (网易号, 今日头条), not checked against a copy of 《千里命稿》. Internally consistent: the computed day-pillar of 31 March 1911 is 庚子, and 辰时 on a 庚 day is 庚辰. 08:00 is only the midpoint.",
+   "place": "浙江嘉兴 (Jiaxing, Zhejiang, China)",
+   "lat": 30.75,
+   "lon": 120.76,
+   "time_range": [
+    "07:00",
+    "09:00"
+   ],
+   "time_precision": "shichen-midpoint"
+  },
+  "death": "1988-10-14",
+  "sources": [
+   "https://www.163.com/dy/article/KV0TS89P0556CBBY.html",
+   "https://www.toutiao.com/zixun/7489337535278893083/",
+   "https://ah.lib.nccu.edu.tw/bitstream/140.119/139436/1/63.pdf"
+  ],
+  "verified": true,
+  "notes": "No Wikipedia article. Life dates 1911-1988 are confirmed by an academic paper (NCCU); the exact birth date, the death date 14 October 1988 and the birthplace come only from popular articles. Place of death is contradictory in those articles (Hong Kong vs. an accident in Taipei)."
+ }
+]

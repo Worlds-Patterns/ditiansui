@@ -42,5 +42,27 @@
   },
   "result": "conflicting",
   "why": "字面没有，但藏干有：辰中乙"
+ },
+ {
+  "id": "DTS·09·20",
+  "step": "A3",
+  "quote": "天干火虛、無木生扶",
+  "check": {
+   "type": "无",
+   "phase": "木"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：亥中甲"
+ },
+ {
+  "id": "DTS·09·25",
+  "step": "A4",
+  "quote": "火旺無土",
+  "check": {
+   "type": "无",
+   "phase": "土"
+  },
+  "result": "conflicting",
+  "why": "字面没有，但藏干有：寅中戊、午中己"
  }
 ]
