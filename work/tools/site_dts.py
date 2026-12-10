@@ -42,7 +42,7 @@ for i, name in enumerate(ALL, 1):
     cc = f"{i:02d}"
     if cc in chs and cc in idx:
         _, _, first, last, n, _ = idx[cc]
-        k = len(glob.glob(os.path.join(fp, f"{cc}-*.md")))
+        k = len([x for x in glob.glob(os.path.join(fp, f"{cc}-*.md")) if not x.endswith(".en.md")])
         rows.append(f"| {i} | [{name}]({m['pages'][cc]}.md) | {first}" + (f" – {last}" if last != first else "") +
                     f" | {n or '—'} | " + (f"[{k} 篇](../fupan/index.md#{cc})" if k else "—") + " |")
     else:
@@ -104,4 +104,9 @@ if rvs:
     nav += "          - 命例复盘: ditiansui/fupan/index.md\n"
 y = y[:a] + nav + y[b:]
 open(os.path.join(site, "mkdocs.yml"), "w", encoding="utf-8").write(y)
+en_cases = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "en", "cases")
 print("章节页", len([c for c in chs if c in m["pages"]]), "；复盘页", len(glob.glob(os.path.join(fp, "[0-9]*.md"))))
+if os.path.isdir(en_cases):
+    out = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build_reviews_en.py"), en_cases, site],
+                         capture_output=True, text=True)
+    print(out.stdout, out.stderr)
