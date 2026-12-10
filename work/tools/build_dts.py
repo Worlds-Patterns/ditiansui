@@ -171,7 +171,7 @@ def main():
             p = " ".join(re.findall(GZ, re.search(r"^四柱:(.*)$", b.group(2), re.M).group(1)))
             if p in OVERRIDE:
                 r = by_no[OVERRIDE[p][0]]
-                hold[r["no"]] = OVERRIDE[p][1]
+                pass  # 2026-12: 作者已按底本改定四柱，不再暂缓
             else:
                 cand = [r for r in by_p.get(p, []) if r["no"] not in used]
                 same = [r for r in cand if r["no"].startswith(cc + "-")]
