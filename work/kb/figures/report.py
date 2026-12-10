@@ -36,9 +36,9 @@ def card(n):
             + (f'<div class="fl">{"；".join(flags)}</div>' if flags else "")
             + f'<div class="src">{" · ".join(f"<a href={e(s)}>{e(s.split("/")[2])}</a>" for s in r["sources"][:3])}</div></div>')
 
-def pair_block(a, b, note):
+def pair_block(a, b, note, show_metric=True):
     ra, rb = F[a], F[b]
-    r = next((x for x in CMP["figure_pairs"] if {x["a"], x["b"]} == {a, b}), None)
+    r = next((x for x in CMP["figure_pairs"] if {x["a"], x["b"]} == {a, b}), None) if show_metric else None
     return (f'<div class="pair"><div class="two">{card(a)}{card(b)}</div><p class="note">{note}'
             + (f' 程序的判断：<b>{r["level_name"]}</b>；十神位置相近度 {r["natal"]}（1 为全同）；大运{"同向" if r["same_dir"] else "一顺一逆"}，前六步所走的方重合 {int(r["overlap"] * 6)} 步。' if r else "") + "</p></div>")
 
@@ -57,8 +57,8 @@ parts = [f'<main><h1>名人命盘库 · 预览</h1><p class="lead">{len(ALL)} �
          "生日逐条附来源；排盘用本站「生日 → 四柱」同一套历法代码（立春换年、十二节换月、子初换日，不做真太阳时）。这份预览只给作者看，没有上站。</p>"
          '<p class="box">这里只做两件事：把生日换算成干支，并按十神结构和大运方位找相近的盘。它不判断谁的命好，也不拿名人的生平去「验证」八字——名人是事后挑出来的，生平人人皆知，'
          "凡是事后去对，总能对上一些。若上站，建议放在「方法与边界」之下，标明是数据集。</p>",
-         "<h2>你提到的一对：林奈与李时珍</h2>",
-         pair_block("卡尔·林奈", "李时珍", "两人同为甲木日主，都生在夏季（林奈巳月，李时珍未月）；大运一逆一顺：林奈前六步走东方、北方，李时珍走西方、北方。除日主与季节外，年、月、日支的十神几乎都不一样，所以按本站的度量，它们是「同日干同季」，不是结构相近。另：李时珍的月日出自后世方志与传说，正史只确定是 1518 年；林奈的时辰是约数。"),
+         "<h2>作者标注的一对：林奈与李时珍</h2>",
+         pair_block("卡尔·林奈", "李时珍", "作者标注：两人格局相同，大运一顺一逆（林奈逆行，前六步走东方、北方；李时珍顺行，走西方、北方）。资料上的提醒：李时珍的月日出自后世方志与传说，正史只确定是 1518 年；林奈的时辰是约数。", show_metric=False),
          "<h2>名人之间最相近的几对</h2>"]
 seen = 0
 for r in CMP["figure_pairs"]:
