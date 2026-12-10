@@ -56,7 +56,8 @@ out = ["# Case reviews", "",
        "commentary reasons, how the natal chart works, the functional and useful gods, each luck period, an overall "
        "assessment, and points flagged by the author. The chart and the original commentary are taken from this site's "
        "collated text of the book; where the author's judgement differs from the book, it is noted in the sixth part.", "",
-       f"{len(titles)} of the {total} reviews are in English so far. The others open in Chinese.", ""]
+       (f"All {total} reviews are available in English." if len(titles) == total else
+        f"{len(titles)} of the {total} reviews are in English so far. The others open in Chinese."), ""]
 for line in zi.split("\n"):
     h = re.match(r"## (\S+) \{ #(\d\d) \}", line)
     r = re.match(r"\| \[`(DTS·(\d\d)·(\d\d))`\]\(([^)]+)\) \| \[(.*)\]\([^)]+\) \| (.*) \|$", line)

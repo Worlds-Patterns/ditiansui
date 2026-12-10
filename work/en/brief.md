@@ -116,6 +116,21 @@ degrees. If the source adds a modern comparison in parentheses, translate it as 
 A term without a settled English form (金神, 两气成象, 天覆地载 …) is translated literally with the
 Chinese in parentheses at its first mention in the essay.
 
+## Settled in the pilot (use these too)
+
+- Relations between two branches or stems are written with an en dash: "the 子–午 clash", "the 申–辰 half frame",
+  "the 乙–庚 combination". Scare quotes around a bare stem or branch (“子水”) are dropped: 子 water.
+- A stem and a branch from different pillars written together in the source (庚申金, 壬亥水) stay adjacent:
+  "庚申 metal", "壬亥 water".
+- 水火既济 / 既济 "water and fire in completion"; 四正 "the four cardinal branches"; 泄秀 "drains its refined *qi*";
+  破局 "breaks the impasse" (死锁 stays "deadlock"); 假神 / 真神 "false god" / "true god"; 三奇 "Three Wonders";
+  拱贵 "arching nobility"; 各立门户 "each keeping its own house"; 儿能救母 "the child can rescue the mother";
+  三会局 "three-branch meeting"; 生化有情 "generation and transformation with affinity"; 克功 "the work of control";
+  刑妻克子 "harm to wife and children"; 内耗 "internal friction"; 金盖木头 "metal sits on top of wood";
+  青云 "a steep rise"; 寒衿 "poor licentiate"; 助暴 "aiding its violence".
+- Finished examples to imitate for layout and register: `en/cases/04-01.md` and `en/cases/05-01.md`
+  (their sources are `tone/cases/04-01.md` and `tone/cases/05-01.md`). Read one pair before you start.
+
 ## Before you finish each file
 
 - Lines 1–2 and the six Chinese heading lines are in place; the file has the same number of
