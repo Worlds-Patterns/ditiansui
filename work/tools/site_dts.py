@@ -30,6 +30,8 @@ if rvs:
     out = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build_reviews.py"), author,
                           os.path.join(stage, "map.json"), fp, "--only", ",".join(rvs)], capture_output=True, text=True)
     print(out.stdout, out.stderr)
+SUPP = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "import", "补编复盘-先行审阅本-首批153例.md")
+REBUILD_SUPP = rvs and os.path.exists(SUPP)   # 补编复盘在复盘目录生成之后加入（见 build_reviews_supp.py）
 
 # ---- 通神论 index
 ALL = ["天道", "地道", "人道", "知命", "理气", "配合", "天干", "地支", "干支总论", "形象", "方局", "八格", "体用", "精神", "月令",
@@ -76,7 +78,7 @@ if lq_chs:
 lines = ["---", "hide:", "  - toc", "---", "", "# 命例复盘", "",
          "作者对《滴天髓阐微》书中命例的逐例复盘。每篇六段：原批判断逻辑、八字原局核心做功方式、功用神判断、各步大运喜忌判断、总体八字评价、特别标出。",
          "盘面与原批取自本站校定的底本文字；作者的判断与书不同之处在第六段标出。", "",
-         "每张卡是一例的提要：此人是谁、做到多高；复盘里「特别标出」的那一点；四柱，以及八步大运的起落。"
+         "每张卡是一例的提要：此人是谁；原批对他身份与结局的原话（上方小标签逐条对应这些原话，只转述，不分高低）；复盘里「特别标出」的那一点；四柱，以及八步大运的起落。"
          "曲线在上为吉、居中为平、在下为凶，是复盘对各步大运的判断，不是另外核实过的生平。卡片文字是对复盘的摘要，点卡片读全文。书中自己成对摆出来比较的命例（「只换一字」「大同小异」），见[对照命例](../duizhao.md)。", "",
          "<!-- 复盘卡片 -->", "", "## 按章目录", ""]   # 卡片由站点的 hooks/cards.py 渲染，文字在 data/fupan-cards.yml
 for cc in rvs:
@@ -108,6 +110,10 @@ if rvs:
     nav += "          - 对照命例: ditiansui/duizhao.md\n"
 y = y[:a] + nav + y[b:]
 open(os.path.join(site, "mkdocs.yml"), "w", encoding="utf-8").write(y)
+if REBUILD_SUPP:
+    out = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build_reviews_supp.py"), SUPP,
+                          os.path.join(stage, "map.json"), site], capture_output=True, text=True)
+    print(out.stdout.splitlines()[0] if out.stdout else "", out.stderr)
 en_cases = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "en", "cases")
 print("章节页", len([c for c in chs if c in m["pages"]]), "；复盘页", len(glob.glob(os.path.join(fp, "[0-9]*.md"))))
 if os.path.isdir(en_cases):
